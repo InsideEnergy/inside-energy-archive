@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Listen To U.S. Coal Production Fall Off A Cliff | Inside Energy</title>
+<meta name="description" content="America’s coal industry is hurting, facing layoffs and bankruptcies. The drop off in coal production over the past year is staggering. But what does it sound like? We’ve mapped the data to music so you can hear coal production fall off a cliff.">
+<link rel="stylesheet" href="/assets/style.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap">
+    <a class="site-name" href="/">Inside Energy</a>
+    <form class="site-search" action="/search/" method="get" role="search">
+      <input type="search" name="q" placeholder="Search the archive" aria-label="Search the archive">
+    </form>
+  </div>
+  <p class="archive-note">An archive of Inside Energy's reporting, 2014–2018. This site is no longer updated.</p>
+</header>
+<main class="wrap">
+
+<article class="post" data-pagefind-body>
+  <header>
+    <p class="kicker" data-pagefind-ignore><a href="/category/audio/">Audio</a></p>
+    <h1>Listen To U.S. Coal Production Fall Off A Cliff</h1>
+    <p class="meta">By <span data-pagefind-filter="Author" data-pagefind-weight="5"><a href="/author/jbrock/">Jordan Wirfs-Brock</a></span> ·
+      <time datetime="2016-05-03T15:46:41">May 3, 2016</time></p>
+  </header>
+  <figure class="hero"><img src="/wp-content/uploads/2016/05/featured_image-771x501.jpg" alt=""></figure>
+  <div class="entry"><p>America’s coal industry is hurting: In the past year, thousands of workers have been <a href="/2016/04/28/more-coal-layoffs-in-wyoming/">laid off</a> and a majority of the country’s major coal companies have <a href="/2016/04/13/interactive-timeline-the-collapse-of-the-worlds-largest-coal-company/">filed for bankruptcy</a>. Coal production is at 30-year low. Here’s what three decades worth of U.S. coal production looks like:</p>
+<div class="visible-phone"><img decoding="async" src="/wp-content/uploads/2016/05/coal_weekly_prod_graph_mobile-2.jpg" alt="" width="100%" /></div>
+<div class="visible-tablet"><img decoding="async" src="/wp-content/uploads/2016/05/responsive_coal_sonification_tablet-1.jpg" alt="" width="100%" /></div>
+<div class="visible-desktop"><img decoding="async" src="/wp-content/uploads/2016/05/coal_weekly_prod_graph.jpg" alt="" width="100%" /></div>
+<p><small><strong>Get the data: <a href="https://raw.githubusercontent.com/InsideEnergy/Data-for-stories/master/20160503-coal-production-sonification/coal_prod_1984_2016_weeks_summed.csv" target="_blank">CSV</a> | <a href="https://github.com/InsideEnergy/Data-for-stories/blob/master/20160503-coal-production-sonification/coal_prod_1984_2016_weeks_summed.xlsx?raw=true">XLS</a> | <a href="https://docs.google.com/spreadsheets/d/1G36CPAx1NWj56nQorQodOV-1p_128eoTFUSyq2SVWhE/edit?usp=sharing" target="_blank">Google Sheets</a> | Source and notes: <a href="https://github.com/InsideEnergy/Data-for-stories/tree/master/20160503-coal-production-sonification">Github</a></strong></small></p>
+<p>The drop off in the past year (the orange portion of the graph) is staggering. <strong>But what does it sound like? Listen to this audio clip to <i>hear</i> coal production fall off a cliff:</strong></p>
+<p><iframe loading="lazy" src="https://w.soundcloud.com/player/?url=https%3A//api.soundcloud.com/tracks/262354655&amp;color=ff5500&amp;auto_play=false&amp;hide_related=false&amp;show_comments=true&amp;show_user=true&amp;show_reposts=false" width="100%" height="166" frameborder="no" scrolling="no"></iframe></p>
+<p>So what happened to coal? In the 1980s, coming off the 1970s energy crisis and the newly updated Clean Air Act, production fluctuated. But it hovered at an average of 17 million tons a week from 1984 to 1988.</p>
+<p>Then, starting in the late 1980s, cheap, low-sulfur Wyoming coal burst on to the scene. Wyoming coal was desirable because it helped coal-fired power plants meet air quality requirements without installing expensive scrubbers. During the 1990s, production soared, rising 13 percent, from 19.2 million tons a week in 1992 to 21.6 million tons a week in 1998.</p>
+<p>And it kept on soaring. In the 2000s, America experiencing a housing boom. Construction of millions of new homes required lots of electricity. Natural gas prices were high, making burning coal the most economic way to feed the housing boom’s hunger for electricity. In 2008, coal reached a peak – averaging 23 million tons a week.</p>
+<p>But then, everything changed. The U.S. natural gas industry took off, with the expansion of hydraulic fracturing techniques, and natural gas was cheap and abundant. Dozens of old coal-fired power plants have been retired and replaced with natural gas and renewables.</p>
+<p>Coal has been up and down since 2010, with more downs than ups. And in the past year, it fell off a virtual cliff. Weekly U.S. coal production plunged from 20 million tons a week at the beginning of 2015 to just 10 million tons in the week of April 23, 2016. If we take out holiday weeks (like the Fourth of July and New Year’s), the six worst weeks for coal – ever – have been in 2016.</p>
+<p>For coal, it’s back to the 1980s. What took three decades to build up has taken a year to undo. Which means communities whose economies rely on coal, like Wyoming, are figuring out struggling to figure out what comes next. For more on this topic, check out Leigh Paterson’s look at <a href="/2016/04/22/coal-communities-consider-life-after-layoffs/">life after layoffs in Gillette</a>, Wyoming, and ideas for <a href="/2016/04/29/how-to-diversify-wyomings-economy/">how to diversify Wyoming’s economy</a>, gathered at a recent Inside Energy event in Laramie.</p>
+<p><b>How did we turn coal data into sound?</b></p>
+<p>You are able to listen to coal production data through a process called <i>sonification</i>, where we map numeric data to musical tones. Here’s how we did it:</p>
+<ul>
+<li>Inside Energy downloaded <a href="https://www.eia.gov/coal/production/weekly/">weekly coal production data </a>from the Energy Information Administration from 1984 through 2016.</li>
+<li>We removed short weeks (the Fourth of July and the weeks at the very beginning and end of the year), which represented blips in the data.</li>
+<li>Using a software package called <a href="https://github.com/cirlabs/miditime">MIDITime</a> developed by Mike Corey of <a href="https://www.revealnews.org/" target="_blank">Reveal</a>, we turned each weekly data point into a tone ranging over five octaves, with the pitch scaled to the highest and lowest data points.</li>
+<li>The weeks are then played at a rate of roughly nine weeks each second to get 32 years of coal data in just over three minutes.</li>
+</ul>
+<p>Here’s the full sonification, without narration:<br />
+<iframe loading="lazy" src="https://w.soundcloud.com/player/?url=https%3A//api.soundcloud.com/tracks/262299667%3Fsecret_token%3Ds-UtZBB&amp;color=ff5500&amp;auto_play=false&amp;hide_related=false&amp;show_comments=true&amp;show_user=true&amp;show_reposts=false" width="100%" height="166" frameborder="no" scrolling="no"></iframe></p>
+</div>
+  <footer class="terms"><p><strong>Filed under:</strong> <a data-pagefind-filter="Category" href="/category/audio/">Audio</a>, <a data-pagefind-filter="Category" href="/category/inside-energy-news/">Inside Energy News</a>, <a data-pagefind-filter="Category" href="/category/making-energy/">Making Energy</a></p><p data-pagefind-weight="2"><strong>Tags:</strong> <a href="/tag/coal/">Coal</a>, <a href="/tag/coal-production/">coal production</a>, <a href="/tag/data-sonification/">data sonification</a>, <a href="/tag/data-visualization/">data visualization</a>, <a href="/tag/wyoming/">Wyoming</a></p></footer>
+</article>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <p>Inside Energy was a public media collaboration covering America's energy issues, 2014–2018.
+    This archive preserves its stories as they were published.</p>
+    <p><a href="/about/">About</a> · <a href="/meettheteam/">Meet the team</a> · <a href="/partners/">Partners</a> · <a href="/search/">Search</a></p>
+  </div>
+</footer>
+</body>
+</html>

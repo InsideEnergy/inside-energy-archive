@@ -9,12 +9,12 @@ America's energy issues from 2014 to 2018. It replaces the original WordPress si
 |---|---|---|
 | 1. Back up content | `python3 scripts/fetch_wp.py` | Saves posts, pages, media metadata, categories, tags and authors from the WordPress REST API into `data/wp/` |
 | 2. Back up images | `python3 scripts/download_uploads.py` | Downloads every `/wp-content/uploads/` file listed in `data/upload_urls.txt` into `media/` (about 3.7 GB, not in git) |
-| 3. Build | `python3 scripts/build.py --all` | Writes the static site into `site/`, with oversized images shrunk into `media_web/` |
-| 4. Search | `npx -y pagefind --site site` | Builds the search index in `site/pagefind/` |
-| 5. Preview | `cd site && python3 -m http.server 8765` | Then open http://localhost:8765/ |
-| 6. Publish | `scripts/deploy.sh` | Commits `site/` to the `gh-pages` branch and pushes it |
+| 3. Build | `python3 scripts/build.py --all` | Writes the static site into `docs/`, with oversized images shrunk into `media_web/` |
+| 4. Search | `npx -y pagefind --site docs` | Builds the search index in `docs/pagefind/` |
+| 5. Preview | `cd docs && python3 -m http.server 8765` | Then open http://localhost:8765/ |
+| 6. Publish | Commit and push `main` (e.g. in GitHub Desktop) | GitHub Pages serves the `docs/` folder of `main` |
 
-The WordPress site is gone, so steps 1–2 can't be re-run. `data/wp/` and the `media/` backup are the source of truth.
+Once the WordPress site is gone, steps 1–2 can't be re-run. `data/wp/` and the `media/` backup are the source of truth.
 Series (`data/wp/series.json`) were scraped from the live sitemap because the REST API didn't expose them.
 
 ## Notes

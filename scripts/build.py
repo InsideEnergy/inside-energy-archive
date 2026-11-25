@@ -6,7 +6,7 @@ Every post is written to the same URL path it had on WordPress
 Usage:
   python3 scripts/build.py --ids 2404,13389   # build a subset (test run)
   python3 scripts/build.py --all              # build everything
-Then run Pagefind to add search:  npx -y pagefind --site site
+Then run Pagefind to add search:  npx -y pagefind --site docs
 """
 import argparse
 import html
@@ -25,7 +25,7 @@ MEDIA_WEB = ROOT / "media_web"  # cache of web-sized copies of oversized images
 WEB_MAX_BYTES = 150_000
 WEB_MAX_PX = 2000
 WEB_JPEG_QUALITY = 80
-SITE = ROOT / "site"
+SITE = ROOT / "docs"  # GitHub Pages serves main branch /docs
 TEMPLATES = ROOT / "templates"
 
 SITE_HOST = re.compile(r"(?:https?:)?//(?:www\.)?insideenergy\.org(?=[/\"'\s?#]|$)")
