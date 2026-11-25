@@ -142,24 +142,26 @@ class Archive:
         content = rewrite(post["content"]["rendered"])
         cats = self.term_links(post["categories"], self.cats)
         tags = self.term_links(post["tags"], self.tags)
-        kicker = f'<p class="kicker">{cats[0]}</p>' if cats else ""
+        kicker = f'<p class="kicker" data-pagefind-ignore>{cats[0]}</p>' if cats else ""
+        # Make categories a search filter (checkboxes) and tags plain searchable text.
+        cat_filters = [c.replace("<a ", '<a data-pagefind-filter="Category" ', 1) for c in cats]
         footer = ""
         if cats:
-            footer += f'<p><strong>Filed under:</strong> {", ".join(cats)}</p>'
+            footer += f'<p><strong>Filed under:</strong> {", ".join(cat_filters)}</p>'
         if tags:
-            footer += f'<p><strong>Tags:</strong> {", ".join(tags)}</p>'
+            footer += f'<p data-pagefind-weight="2"><strong>Tags:</strong> {", ".join(tags)}</p>'
         desc = html.unescape(re.sub("<[^>]+>", "", post["excerpt"]["rendered"])).strip()[:300]
         body = f"""
 <article class="post" data-pagefind-body>
   <header>
     {kicker}
     <h1>{post["title"]["rendered"]}</h1>
-    <p class="meta">By <span data-pagefind-meta="author">{self.author(post)}</span> ·
-      <time datetime="{post["date"]}" data-pagefind-meta="date">{nice_date(post["date"])}</time></p>
+    <p class="meta">By <span data-pagefind-filter="Author" data-pagefind-weight="5">{self.author(post)}</span> ·
+      <time datetime="{post["date"]}">{nice_date(post["date"])}</time></p>
   </header>
   {self.hero(post, content)}
   <div class="entry">{content}</div>
-  <footer class="terms" data-pagefind-ignore>{footer}</footer>
+  <footer class="terms">{footer}</footer>
 </article>"""
         self.write(url_path(post["link"]), self.page(post["title"]["rendered"], body, desc))
 
