@@ -310,6 +310,10 @@ def main():
     a.build_home(posts)
     a.build_search()
     (SITE / ".nojekyll").write_text("")
+    # GitHub Pages custom domain. Keep this in sync with Settings -> Pages -> Custom domain,
+    # or a rebuild would remove the domain.
+    if (ROOT / "CNAME").exists():
+        shutil.copy2(ROOT / "CNAME", SITE / "CNAME")
     missing = a.copy_assets()
     print(f"built {len(posts)} posts, {n_tax} author/category/tag pages")
     print(f"copied {len(a.uploads) - len(missing)} upload files; {len(missing)} not yet downloaded")
