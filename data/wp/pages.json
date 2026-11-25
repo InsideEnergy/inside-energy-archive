@@ -1,0 +1,1039 @@
+[
+ {
+  "id": 17,
+  "date": "2014-04-24T08:41:55",
+  "date_gmt": "2014-04-24T14:41:55",
+  "guid": {
+   "rendered": "http://www.insideenergy.org/?page_id=17"
+  },
+  "modified": "2016-01-12T13:55:46",
+  "modified_gmt": "2016-01-12T20:55:46",
+  "slug": "about",
+  "status": "publish",
+  "type": "page",
+  "link": "https://insideenergy.org/about/",
+  "title": {
+   "rendered": "About The Project"
+  },
+  "content": {
+   "rendered": "<p><!--more--></p>\n<h3>Inside Energy</h3>\n<p><strong>What is the state of energy reporting today?</strong></p>\n<p>Here are some things we’ve heard people say about energy reporting: It’s boring. It’s complicated. I feel like I need a PhD or several decades of work experience in the industry to understand it. It’s polarized and politicized. It doesn’t matter to me.</p>\n<p>Well, we don’t think energy reporting has to be that way. In fact, we think energy is the most important topic of our time – so its imperative that energy information is accessible and engaging.</p>\n<p><strong>How is Inside Energy different?</strong></p>\n<p>Inside Energy brings energy reporting down to earth. We look at how energy is made, moved and used, by telling the stories of the people involved. We show you how energy is part of your daily life. And we answer the questions you’ve always had about energy but were afraid to ask.</p>\n<p><strong>What is Inside Energy’s approach?</strong></p>\n<p>We go deep into stories using investigative and data-driven techniques. And we pride ourselves as much in our storytelling as in our reporting. We bring you stories on complex topics that are clear, approachable, and yes, even fun.</p>\n<p><strong><img loading=\"lazy\" decoding=\"async\" class=\"wp-image-2700 alignright\" src=\"http://insideenergy.org/wp-content/uploads/2014/04/CPB-Logo_Press-336x421.jpg\" alt=\"CPB Logo_Press\" width=\"131\" height=\"164\" srcset=\"https://insideenergy.org/wp-content/uploads/2014/04/CPB-Logo_Press-336x421.jpg 336w, https://insideenergy.org/wp-content/uploads/2014/04/CPB-Logo_Press.jpg 689w\" sizes=\"auto, (max-width: 131px) 100vw, 131px\" />How did the project start?</strong></p>\n<p>Inside Energy is a collaborative journalism initiative among public media with roots in Colorado, Wyoming and North Dakota and growing to include other states. We are funded by a grant from the Corporation for Public Broadcasting.</p>\n<h3>Mission Statement</h3>\n<p>The mission of Inside Energy, in collaboration with its partner stations, is to create a more informed public on energy issues. We seek to make energy issues a household topic and to inspire community conversations on the topic of energy.  We strive to create a deeper understanding and appreciation of how energy is a part of every aspect of our modern life and how our choices in energy consumption impact the world around us.  To this end, Inside Energy uses data and investigative reporting techniques to produce intelligent and approachable stories on how we make energy, move energy and use energy; stories that meet the highest standards of public service in journalism.</p>\n<p>We are honest and respectful in our reporting and storytelling and work to be balanced, independent and impartial.  Our reporting and research methods are transparent.  Our data analysis and sources are published and available alongside each of our investigative stories.  Inside Energy is accountable for all we produce.</p>\n<h3>Foundational and Ongoing Funding</h3>\n<p>Inside Energy was launched with a two-year, $1.4 million startup grant from the Corporation for Public Broadcasting. <a href=\"http://insideenergy.org/support/\">IE pursues ongoing and sustaining partnership funding</a> through individuals, foundations, corporations, businesses and organizations that share an interest in the national and local energy discussion.</p>\n<h3>The Inside Energy Team</h3>\n<div class=\"embed-container\"><iframe loading=\"lazy\" src=\"//www.youtube.com/embed/OLpFhKL41MI?list=UUA9sUzynPM-tTqtK3tuEAsw\" width=\"560\" height=\"315\" frameborder=\"0\" allowfullscreen=\"allowfullscreen\"></iframe></div>\n<p>Inside Energy is uniquely situated to lead important national energy conversations. <a href=\"http://insideenergy.org/meettheteam/\">The expertise of the Inside Energy newsroom</a> includes an executive supervisor, an editorial leader, a project manager and a host of journalists, data specialists, broadcast talent and digital/social media professionals.</p>\n<p>The public media organizations that comprise Inside Energy represent states that run the gamut of energy production and research in the U.S. These states produce or extract oil, gas, coal, wind, solar, geothermal and biofuels. They host examples of emerging, booming, mature and declining energy ecosystems. And they’re home to renowned research institutions, including the National Renewable Energy Laboratory and the Institute for Energy Research.</p>\n<p>Become an <a href=\"http://insideenergy.us10.list-manage.com/subscribe?u=d72986e338f1e1dea558fc29e&amp;id=05955fd1d5\">Energy Insider</a> today to keep up with expert level reporting on the energy issues that matter to you the most.</p>\n<h3>Join Us: Become An Associate Partner</h3>\n<p>Inside Energy is growing and we&#8217;re seeking additional partners who would like to become part of a strong network of quality energy coverage across the country. We&#8217;re creating a central clearinghouse and repository for public media coverage of energy.</p>\n<p>If you&#8217;d like to air our radio and TV news features and series, and augment your broadcast or website with our video content, please read our <a href=\"http://insideenergy.org/terms-of-use/\">content sharing agreement</a> and <strong>contact Executive Editor Alisa Barba, abarba@insideenergy.org</strong>. Ask Alisa about our free &#8220;evaluation phase,&#8221; during which IE content costs you nothing.</p>\n",
+   "protected": false
+  },
+  "excerpt": {
+   "rendered": "",
+   "protected": false
+  },
+  "author": 2,
+  "featured_media": 0,
+  "parent": 0,
+  "menu_order": 0,
+  "comment_status": "open",
+  "ping_status": "open",
+  "template": "",
+  "meta": {
+   "footnotes": ""
+  },
+  "class_list": [
+   "post-17",
+   "page",
+   "type-page",
+   "status-publish",
+   "hentry"
+  ],
+  "_links": {
+   "self": [
+    {
+     "href": "https://insideenergy.org/wp-json/wp/v2/pages/17",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://insideenergy.org/wp-json/wp/v2/pages"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://insideenergy.org/wp-json/wp/v2/types/page"
+    }
+   ],
+   "author": [
+    {
+     "embeddable": true,
+     "href": "https://insideenergy.org/wp-json/wp/v2/users/2"
+    }
+   ],
+   "replies": [
+    {
+     "embeddable": true,
+     "href": "https://insideenergy.org/wp-json/wp/v2/comments?post=17"
+    }
+   ],
+   "version-history": [
+    {
+     "count": 0,
+     "href": "https://insideenergy.org/wp-json/wp/v2/pages/17/revisions"
+    }
+   ],
+   "wp:attachment": [
+    {
+     "href": "https://insideenergy.org/wp-json/wp/v2/media?parent=17"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 19,
+  "date": "2014-04-24T08:56:43",
+  "date_gmt": "2014-04-24T14:56:43",
+  "guid": {
+   "rendered": "http://www.insideenergy.org/?page_id=19"
+  },
+  "modified": "2017-09-12T10:46:44",
+  "modified_gmt": "2017-09-12T16:46:44",
+  "slug": "meettheteam",
+  "status": "publish",
+  "type": "page",
+  "link": "https://insideenergy.org/meettheteam/",
+  "title": {
+   "rendered": "Meet The Team"
+  },
+  "content": {
+   "rendered": "<p><img loading=\"lazy\" decoding=\"async\" class=\"aligncenter size-large wp-image-38956\" src=\"http://insideenergy.org/wp-content/uploads//2014/04/Team_Smiling-771x514.jpg\" alt=\"team_smiling\" width=\"771\" height=\"514\" srcset=\"https://insideenergy.org/wp-content/uploads/2014/04/Team_Smiling-771x514.jpg 771w, https://insideenergy.org/wp-content/uploads/2014/04/Team_Smiling-336x224.jpg 336w, https://insideenergy.org/wp-content/uploads/2014/04/Team_Smiling-768x512.jpg 768w, https://insideenergy.org/wp-content/uploads/2014/04/Team_Smiling-1170x780.jpg 1170w\" sizes=\"auto, (max-width: 771px) 100vw, 771px\" /></a></p>\n<div id=\"attachment_436\"  class=\"wp-caption module image alignleft\" style=\"max-width: 140px;\"><img loading=\"lazy\" decoding=\"async\" class=\"wp-image-436 size-thumbnail\" src=\"http://insideenergy.org/wp-content/uploads/2014/07/AlisaBarber_1000px-140x140.jpg\" alt=\"Alisa Joyce Barba is an award-winning journalist, producer, writer and editor with 25 years experience in both network and public broadcasting. Prior to IE, she served as Senior Editor for Fronteras: the Changing America Desk, a regional news collaboration project involving seven public radio stations across the southwest. She also served as Western Bureau Chief for NPR for 12 years.\" width=\"140\" height=\"140\" srcset=\"https://insideenergy.org/wp-content/uploads/2014/07/AlisaBarber_1000px-140x140.jpg 140w, https://insideenergy.org/wp-content/uploads/2014/07/AlisaBarber_1000px-336x336.jpg 336w, https://insideenergy.org/wp-content/uploads/2014/07/AlisaBarber_1000px-771x771.jpg 771w, https://insideenergy.org/wp-content/uploads/2014/07/AlisaBarber_1000px-60x60.jpg 60w, https://insideenergy.org/wp-content/uploads/2014/07/AlisaBarber_1000px-32x32.jpg 32w, https://insideenergy.org/wp-content/uploads/2014/07/AlisaBarber_1000px-64x64.jpg 64w, https://insideenergy.org/wp-content/uploads/2014/07/AlisaBarber_1000px-96x96.jpg 96w, https://insideenergy.org/wp-content/uploads/2014/07/AlisaBarber_1000px-128x128.jpg 128w, https://insideenergy.org/wp-content/uploads/2014/07/AlisaBarber_1000px.jpg 1000w\" sizes=\"auto, (max-width: 140px) 100vw, 140px\" /><p class=\"wp-caption-text\">Alisa Barba</p></div>\n<p><strong>Alisa Barba, Executive Editor</strong><br />\n<a style=\"font-size: 19.552px;\" href=\"mailto:abarba@insideenergy.org\" target=\"_blank\" rel=\"noopener noreferrer\">abarba@insideenergy.org</a><br />\n<a href=\"https://twitter.com/alisabarba\" target=\"_blank\" rel=\"noopener noreferrer\">@alisabarba</a></p>\n<p>Alisa Joyce Barba is an award-winning journalist, producer, writer and editor with 25 years experience in both commercial and public broadcasting. Prior to IE, she served as Senior Editor for Fronteras: the Changing America Desk, a regional news collaboration project involving seven public radio stations across the southwest.  She also served as Western Bureau Chief for NPR for 12 years.</p>\n<p><a href=\"Madelyn Beck\"><img loading=\"lazy\" decoding=\"async\" class=\"alignleft size-thumbnail wp-image-58596\" src=\"http://insideenergy.org/wp-content/uploads//2014/04/S8A4721-140x140.jpg\" alt=\"_S8A4721\" width=\"140\" height=\"140\" srcset=\"https://insideenergy.org/wp-content/uploads/2014/04/S8A4721-140x140.jpg 140w, https://insideenergy.org/wp-content/uploads/2014/04/S8A4721-60x60.jpg 60w, https://insideenergy.org/wp-content/uploads/2014/04/S8A4721-32x32.jpg 32w, https://insideenergy.org/wp-content/uploads/2014/04/S8A4721-50x50.jpg 50w, https://insideenergy.org/wp-content/uploads/2014/04/S8A4721-64x64.jpg 64w, https://insideenergy.org/wp-content/uploads/2014/04/S8A4721-96x96.jpg 96w, https://insideenergy.org/wp-content/uploads/2014/04/S8A4721-128x128.jpg 128w\" sizes=\"auto, (max-width: 140px) 100vw, 140px\" /></a><strong>Madelyn Beck, Wyoming Reporter</strong><br />\n<a href=\"mbeck@insideenergy.org\">mbeck@insideenergy.org</a><br />\n<a href=\"https://twitter.com/MadelynBeck8\">@madelynbeck8</a></p>\n<p>Madelyn Beck is from small-town Montana and earned her journalism degree from the University of Montana in Missoula. She worked as a news anchor for Montana Public Radio, reported on the Montana legislature for the Montana Broadcaster&#8217;s Association and reported on cops and crime for KRBD Rainbird Radio in Ketchikan, Alaska. She also has print experience, reporting for the Tioga Tribune in North Dakota, E&amp;E Publishing in Washington, D.C., and the Idaho Mountain Express in Ketchum, Idaho</p>\n<p><strong><img loading=\"lazy\" decoding=\"async\" class=\"alignleft size-thumbnail wp-image-98146\" src=\"http://insideenergy.org/wp-content/uploads//2014/04/New-Pro-Pic-Square-FIXED-140x140.jpg\" alt=\"\" width=\"140\" height=\"140\" srcset=\"https://insideenergy.org/wp-content/uploads/2014/04/New-Pro-Pic-Square-FIXED-140x140.jpg 140w, https://insideenergy.org/wp-content/uploads/2014/04/New-Pro-Pic-Square-FIXED-336x336.jpg 336w, https://insideenergy.org/wp-content/uploads/2014/04/New-Pro-Pic-Square-FIXED-60x60.jpg 60w, https://insideenergy.org/wp-content/uploads/2014/04/New-Pro-Pic-Square-FIXED-32x32.jpg 32w, https://insideenergy.org/wp-content/uploads/2014/04/New-Pro-Pic-Square-FIXED-50x50.jpg 50w, https://insideenergy.org/wp-content/uploads/2014/04/New-Pro-Pic-Square-FIXED-64x64.jpg 64w, https://insideenergy.org/wp-content/uploads/2014/04/New-Pro-Pic-Square-FIXED-96x96.jpg 96w, https://insideenergy.org/wp-content/uploads/2014/04/New-Pro-Pic-Square-FIXED-128x128.jpg 128w, https://insideenergy.org/wp-content/uploads/2014/04/New-Pro-Pic-Square-FIXED.jpg 512w\" sizes=\"auto, (max-width: 140px) 100vw, 140px\" /></a>Dan Boyce, Colorado Reporter</strong><br />\n<a href=\"mailto:dboyce@insideenergy.org\" target=\"_blank\" rel=\"noopener noreferrer\">dboyce@insideenergy.org</a><br />\n<a href=\"https://twitter.com/BoyceDan\" target=\"_blank\" rel=\"noopener noreferrer\">@boycedan</a></p>\n<p>Dan Boyce comes to the Inside Energy team after five years of television and radio reporting in his home state of Montana. In his most recent role as Montana Public Radio’s Capitol Bureau Chief, Dan produced daily stories on state politics and government.</p>\n<div id=\"attachment_443\"  class=\"wp-caption module image alignleft\" style=\"max-width: 140px;\"><img loading=\"lazy\" decoding=\"async\" class=\"wp-image-443 size-thumbnail\" src=\"http://insideenergy.org/wp-content/uploads/2014/07/LauraFrank_1000px-140x140.jpg\" alt=\"Laura Frank is President of News at Rocky Mountain PBS. I-News delivers multimedia reports to news outlets across the Rocky Mountain region and is a founding member of the national nonprofit Investigative News Network.\" width=\"140\" height=\"140\" srcset=\"https://insideenergy.org/wp-content/uploads/2014/07/LauraFrank_1000px-140x140.jpg 140w, https://insideenergy.org/wp-content/uploads/2014/07/LauraFrank_1000px-336x336.jpg 336w, https://insideenergy.org/wp-content/uploads/2014/07/LauraFrank_1000px-771x771.jpg 771w, https://insideenergy.org/wp-content/uploads/2014/07/LauraFrank_1000px-60x60.jpg 60w, https://insideenergy.org/wp-content/uploads/2014/07/LauraFrank_1000px-32x32.jpg 32w, https://insideenergy.org/wp-content/uploads/2014/07/LauraFrank_1000px-64x64.jpg 64w, https://insideenergy.org/wp-content/uploads/2014/07/LauraFrank_1000px-96x96.jpg 96w, https://insideenergy.org/wp-content/uploads/2014/07/LauraFrank_1000px-128x128.jpg 128w, https://insideenergy.org/wp-content/uploads/2014/07/LauraFrank_1000px.jpg 1000w\" sizes=\"auto, (max-width: 140px) 100vw, 140px\" /><p class=\"wp-caption-text\">Laura Frank</p></div>\n<p><strong>Laura Frank, Executive Supervisor</strong><br />\n<a href=\"mailto:lfrank@rmpbs.org\" target=\"_blank\" rel=\"noopener noreferrer\">laurafrank@rmpbs.org</a><br />\n<a href=\"https://twitter.com/Laura_Frank\" target=\"_blank\" rel=\"noopener noreferrer\">@laura_frank</a></p>\n<p>Laura Frank is President and General Manager of News at Rocky Mountain PBS. She founded I-News, a multi-media investigative news organization that delivers multimedia reports to news outlets across the Rocky Mountain region. I-News is a founding member of the national Institute for Nonprofit News.</p>\n<p><img loading=\"lazy\" decoding=\"async\" class=\"size-thumbnail wp-image-73455 alignleft\" src=\"http://insideenergy.org/wp-content/uploads//2014/04/Bio-Pic-140x140.jpg\" alt=\"\" width=\"140\" height=\"140\" srcset=\"https://insideenergy.org/wp-content/uploads/2014/04/Bio-Pic-140x140.jpg 140w, https://insideenergy.org/wp-content/uploads/2014/04/Bio-Pic-336x336.jpg 336w, https://insideenergy.org/wp-content/uploads/2014/04/Bio-Pic-60x60.jpg 60w, https://insideenergy.org/wp-content/uploads/2014/04/Bio-Pic-32x32.jpg 32w, https://insideenergy.org/wp-content/uploads/2014/04/Bio-Pic-50x50.jpg 50w, https://insideenergy.org/wp-content/uploads/2014/04/Bio-Pic-64x64.jpg 64w, https://insideenergy.org/wp-content/uploads/2014/04/Bio-Pic-96x96.jpg 96w, https://insideenergy.org/wp-content/uploads/2014/04/Bio-Pic-128x128.jpg 128w, https://insideenergy.org/wp-content/uploads/2014/04/Bio-Pic.jpg 700w\" sizes=\"auto, (max-width: 140px) 100vw, 140px\" /></a></p>\n<p><strong>Lindsay Hahn, Research and Engagement Fellow</strong><br />\n<a href=\"mailto:lhahn@insideenergy.org\" target=\"_blank\" rel=\"noopener noreferrer\">lhahn@insideenergy.org</a></p>\n<p>Lindsay earned her B.S. in Education and taught high school for four years before realizing her true calling was in multimedia storytelling. She recently graduated from the University of Colorado-Boulder where she earned her Master&#8217;s degree in Journalism along with a graduate certificate in Documentary Studies. Lindsay manages Inside Energy&#8217;s social media presence and assists our reporters and engagement editor in everything from field production to creating engaging energy lesson plans for Colorado students.</p>\n<p><img loading=\"lazy\" decoding=\"async\" class=\"alignleft size-thumbnail wp-image-58597\" src=\"http://insideenergy.org/wp-content/uploads//2014/04/S8A4731-140x140.jpg\" alt=\"Cooper McKim\" width=\"140\" height=\"140\" srcset=\"https://insideenergy.org/wp-content/uploads/2014/04/S8A4731-140x140.jpg 140w, https://insideenergy.org/wp-content/uploads/2014/04/S8A4731-60x60.jpg 60w, https://insideenergy.org/wp-content/uploads/2014/04/S8A4731-32x32.jpg 32w, https://insideenergy.org/wp-content/uploads/2014/04/S8A4731-50x50.jpg 50w, https://insideenergy.org/wp-content/uploads/2014/04/S8A4731-64x64.jpg 64w, https://insideenergy.org/wp-content/uploads/2014/04/S8A4731-96x96.jpg 96w, https://insideenergy.org/wp-content/uploads/2014/04/S8A4731-128x128.jpg 128w\" sizes=\"auto, (max-width: 140px) 100vw, 140px\" /><strong>Cooper McKim, Reporter, Wyoming Public Media</strong><br />\n<a href=\"cmckim5@uwyo.edu\">cmckim5@uwyo.edu</a><br />\n<a href=\"https://twitter.com/coopermckim\">@coopermckim</a></p>\n<p>Cooper McKim joined the team from South Carolina’s NPR station where he reported primarily on flooding and disaster recovery. He also worked at WBUR in Boston and WSHU in Fairfield, Connecticut. Now at Wyoming Public Radio, he reports on natural resources and energy issues – that means covering everything from grizzly bears to renewables. He received his B.A. from Tufts University where he studied Environmental Policy, American Studies, and Music.</p>\n<p><img loading=\"lazy\" decoding=\"async\" class=\"wp-image-46564 size-thumbnail alignleft\" src=\"http://insideenergy.org/wp-content/uploads//2014/04/Paterson_Original-1-140x140.jpg\" width=\"140\" height=\"140\" srcset=\"https://insideenergy.org/wp-content/uploads/2014/04/Paterson_Original-1-140x140.jpg 140w, https://insideenergy.org/wp-content/uploads/2014/04/Paterson_Original-1-60x60.jpg 60w, https://insideenergy.org/wp-content/uploads/2014/04/Paterson_Original-1-32x32.jpg 32w, https://insideenergy.org/wp-content/uploads/2014/04/Paterson_Original-1-50x50.jpg 50w, https://insideenergy.org/wp-content/uploads/2014/04/Paterson_Original-1-64x64.jpg 64w, https://insideenergy.org/wp-content/uploads/2014/04/Paterson_Original-1-96x96.jpg 96w, https://insideenergy.org/wp-content/uploads/2014/04/Paterson_Original-1-128x128.jpg 128w\" sizes=\"auto, (max-width: 140px) 100vw, 140px\" /></a></p>\n<p><strong>Leigh Paterson, Reporter</strong><br />\n<a href=\"mailto:lpaterson@insideenergy.org\" target=\"_blank\" rel=\"noopener noreferrer\">lpaterson@insideenergy.org</a><br />\n<a href=\"https://twitter.com/Sclaterpee\" target=\"_blank\" rel=\"noopener noreferrer\">@Sclaterpee</a></p>\n<p>Leigh Paterson covers Colorado energy issues for Inside Energy.  She was raised in New Jersey, graduated from Lehigh University in Pennsylvania, and then taught English at a culinary high school in France. Leigh then got her Master&#8217;s in Broadcast Journalism from the S.I Newhouse School of Public Communications at Syracuse University, and then moved to Washington D.C. in 2009. After spending two years as a producer at CanadianTV&#8217;s Washington bureau, Leigh left to freelance. She&#8217;s been working with the Inside Energy team since 2014, first in Wyoming and now in Denver.</p>\n<div id=\"attachment_3284\"  class=\"wp-caption module image alignleft\" style=\"max-width: 140px;\"><img loading=\"lazy\" decoding=\"async\" class=\"wp-image-3284 size-thumbnail\" src=\"http://insideenergy.org/wp-content/uploads/2014/04/Rivera_Cropped-140x140.jpg\" width=\"140\" height=\"140\" srcset=\"https://insideenergy.org/wp-content/uploads/2014/04/Rivera_Cropped-140x140.jpg 140w, https://insideenergy.org/wp-content/uploads/2014/04/Rivera_Cropped-336x336.jpg 336w, https://insideenergy.org/wp-content/uploads/2014/04/Rivera_Cropped-768x769.jpg 768w, https://insideenergy.org/wp-content/uploads/2014/04/Rivera_Cropped-771x772.jpg 771w, https://insideenergy.org/wp-content/uploads/2014/04/Rivera_Cropped-60x60.jpg 60w, https://insideenergy.org/wp-content/uploads/2014/04/Rivera_Cropped-1170x1172.jpg 1170w, https://insideenergy.org/wp-content/uploads/2014/04/Rivera_Cropped-32x32.jpg 32w, https://insideenergy.org/wp-content/uploads/2014/04/Rivera_Cropped-64x64.jpg 64w, https://insideenergy.org/wp-content/uploads/2014/04/Rivera_Cropped-96x96.jpg 96w, https://insideenergy.org/wp-content/uploads/2014/04/Rivera_Cropped-128x128.jpg 128w\" sizes=\"auto, (max-width: 140px) 100vw, 140px\" /></a><p class=\"wp-caption-text\">Amber Rivera</p></div>\n<p><b>Amber Rivera, Engagement Editor</b><br />\n<a href=\"mailto:arivera@insideenergy.org\" target=\"_blank\" rel=\"noopener noreferrer\">arivera@insideenergy.org</a><br />\n<a href=\"https://twitter.com/insideenergynow\" target=\"_blank\" rel=\"noopener noreferrer\">@InsideEnergyNow</a>, <a href=\"https://twitter.com/amber_waves\" target=\"_blank\" rel=\"noopener noreferrer\">@amber_waves</a></p>\n<p>Amber Rivera connects our reporting with local communities, and manages reader experience and engagement with our content across all digital platforms. She is a longtime lover and student of energy and environmental issues. Prior to joining IE she worked for a start-up solar financing company, and also advised utility companies, governments, and the World Bank on the financing of electricity infrastructure. She holds a B.S. in Science, Technology, and International Affairs from Georgetown University.</p>\n<div id=\"attachment_3301\"  class=\"wp-caption module image alignleft\" style=\"max-width: 140px;\"><img loading=\"lazy\" decoding=\"async\" class=\"size-thumbnail wp-image-3301\" src=\"http://insideenergy.org/wp-content/uploads/2014/04/Sisk_Cropped-140x140.jpg\" alt=\"Amy Sisk\" width=\"140\" height=\"140\" srcset=\"https://insideenergy.org/wp-content/uploads/2014/04/Sisk_Cropped-140x140.jpg 140w, https://insideenergy.org/wp-content/uploads/2014/04/Sisk_Cropped-336x337.jpg 336w, https://insideenergy.org/wp-content/uploads/2014/04/Sisk_Cropped-768x769.jpg 768w, https://insideenergy.org/wp-content/uploads/2014/04/Sisk_Cropped-771x772.jpg 771w, https://insideenergy.org/wp-content/uploads/2014/04/Sisk_Cropped-60x60.jpg 60w, https://insideenergy.org/wp-content/uploads/2014/04/Sisk_Cropped-1170x1172.jpg 1170w, https://insideenergy.org/wp-content/uploads/2014/04/Sisk_Cropped-32x32.jpg 32w, https://insideenergy.org/wp-content/uploads/2014/04/Sisk_Cropped-64x64.jpg 64w, https://insideenergy.org/wp-content/uploads/2014/04/Sisk_Cropped-96x96.jpg 96w, https://insideenergy.org/wp-content/uploads/2014/04/Sisk_Cropped-128x128.jpg 128w\" sizes=\"auto, (max-width: 140px) 100vw, 140px\" /></a><p class=\"wp-caption-text\">Amy Sisk</p></div>\n<p><strong>Amy Sisk, North Dakota Reporter</strong><br />\n<a href=\"mailto:asisk@insideenergy.org\" target=\"_blank\" rel=\"noopener noreferrer\">asisk@insideenergy.org</a><br />\n<a href=\"https://twitter.com/amyrsisk\" target=\"_blank\" rel=\"noopener noreferrer\">@amyrsisk</a></p>\n<p>Amy Sisk joins Inside Energy after stints reporting in the Bakken oil patch for the Tioga Tribune and covering energy policy for Politico. Most recently, she worked for the Bismarck Tribune writing about education and religion. She is a graduate of the University of Montana School of Journalism, which sent her on assignment to oil country and sparked an interest in energy issues.</p>\n<div id=\"attachment_3285\"  class=\"wp-caption module image alignleft\" style=\"max-width: 140px;\"><img loading=\"lazy\" decoding=\"async\" class=\"wp-image-3285 size-thumbnail\" src=\"http://insideenergy.org/wp-content/uploads/2014/04/Wirfs-Brock_Cropped-140x140.jpg\" width=\"140\" height=\"140\" srcset=\"https://insideenergy.org/wp-content/uploads/2014/04/Wirfs-Brock_Cropped-140x140.jpg 140w, https://insideenergy.org/wp-content/uploads/2014/04/Wirfs-Brock_Cropped-336x336.jpg 336w, https://insideenergy.org/wp-content/uploads/2014/04/Wirfs-Brock_Cropped-768x768.jpg 768w, https://insideenergy.org/wp-content/uploads/2014/04/Wirfs-Brock_Cropped-771x771.jpg 771w, https://insideenergy.org/wp-content/uploads/2014/04/Wirfs-Brock_Cropped-60x60.jpg 60w, https://insideenergy.org/wp-content/uploads/2014/04/Wirfs-Brock_Cropped-1170x1170.jpg 1170w, https://insideenergy.org/wp-content/uploads/2014/04/Wirfs-Brock_Cropped-32x32.jpg 32w, https://insideenergy.org/wp-content/uploads/2014/04/Wirfs-Brock_Cropped-64x64.jpg 64w, https://insideenergy.org/wp-content/uploads/2014/04/Wirfs-Brock_Cropped-96x96.jpg 96w, https://insideenergy.org/wp-content/uploads/2014/04/Wirfs-Brock_Cropped-128x128.jpg 128w\" sizes=\"auto, (max-width: 140px) 100vw, 140px\" /></a><p class=\"wp-caption-text\">Jordan Wirfs-Brock</p></div>\n<p><strong>Jordan Wirfs-Brock, Data Journalist</strong><br />\n<a href=\"mailto:jordanwb@insideenergy.org\" target=\"_blank\" rel=\"noopener noreferrer\">jordanwb@insideenergy.org</a><br />\n<a href=\"https://twitter.com/jordanwb\" target=\"_blank\" rel=\"noopener noreferrer\">@jordanwb</a></p>\n<p>Jordan Wirfs-Brock is a our data guru. She was our data journalist on staff for three years and now helps us out on contract. She is a civic technologist whose passion is telling stories with data and empowering others to do the same. She previously worked in the Piton Foundation&#8217;s Data Initiative, where she used neighborhood-level data to help people improve their communities.</p>\n",
+   "protected": false
+  },
+  "excerpt": {
+   "rendered": "<p>Alisa Barba, Executive Editor abarba@insideenergy.org @alisabarba Alisa Joyce Barba is an award-winning journalist, producer, writer and editor with 25 years experience in both commercial and public broadcasting. Prior to IE, she served as Senior Editor for Fronteras: the Changing America Desk, a regional news collaboration project involving seven public radio stations across the southwest.  She [&hellip;]</p>\n",
+   "protected": false
+  },
+  "author": 2,
+  "featured_media": 24,
+  "parent": 0,
+  "menu_order": 0,
+  "comment_status": "open",
+  "ping_status": "open",
+  "template": "",
+  "meta": {
+   "footnotes": ""
+  },
+  "class_list": [
+   "post-19",
+   "page",
+   "type-page",
+   "status-publish",
+   "has-post-thumbnail",
+   "hentry",
+   "featured-media",
+   "featured-media-image"
+  ],
+  "_links": {
+   "self": [
+    {
+     "href": "https://insideenergy.org/wp-json/wp/v2/pages/19",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://insideenergy.org/wp-json/wp/v2/pages"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://insideenergy.org/wp-json/wp/v2/types/page"
+    }
+   ],
+   "author": [
+    {
+     "embeddable": true,
+     "href": "https://insideenergy.org/wp-json/wp/v2/users/2"
+    }
+   ],
+   "replies": [
+    {
+     "embeddable": true,
+     "href": "https://insideenergy.org/wp-json/wp/v2/comments?post=19"
+    }
+   ],
+   "version-history": [
+    {
+     "count": 0,
+     "href": "https://insideenergy.org/wp-json/wp/v2/pages/19/revisions"
+    }
+   ],
+   "wp:attachment": [
+    {
+     "href": "https://insideenergy.org/wp-json/wp/v2/media?parent=19"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 47,
+  "date": "2014-05-15T12:08:50",
+  "date_gmt": "2014-05-15T18:08:50",
+  "guid": {
+   "rendered": "http://www.insideenergy.org/?page_id=47"
+  },
+  "modified": "2016-12-21T13:42:08",
+  "modified_gmt": "2016-12-21T20:42:08",
+  "slug": "support",
+  "status": "publish",
+  "type": "page",
+  "link": "https://insideenergy.org/support/",
+  "title": {
+   "rendered": "Support Inside Energy"
+  },
+  "content": {
+   "rendered": "<p>We get many questions on how Inside Energy is funded. Inside Energy was originally funded by a <a href=\"http://www.cjr.org/united_states_project/local_journalism_centers_corporation_public_broadcasting.php\" target=\"_blank\">$1.4-million two-year grant from the Corporation for Public Broadcasting</a>. While our application for a third year of funding is pending, this model is not sustainable. Ultimately, IE will need to be supported by individuals, foundations, corporations, businesses and organizations that share this interest in local and national energy discussion.</p>\n<p>Our mission, in collaboration with our partner stations, is to create a more informed public on energy issues, arguably the most important topic of our time. What sets Inside Energy apart is the use of data and investigative reporting techniques that enable us to meet the highest standards of public service in unbiased and fact-based journalism.</p>\n<p>A September 2016 Gallup poll found that public distrust of the mainstream media is at an all-time high. Beginning in 1972, and annually since 1997, Americans have been asked about their “trust and confidence” in the mass media “to report the news fully, accurately and fairly.” Public trust in mainstream media hit its high point of 72% in 1976, but as of fall 2016, the number was just 32%.</p>\n<p>Yet, today’s political environment means that non-profit, nonpartisan news organizations like Inside Energy, focusing on a single issue, will be more needed than ever before.</p>\n<p>So if you are intrigued by our commitment to telling stories about complex topics that are clear, approachable, and yes, even fun; if you value our reports about how energy is made, moved, and used, by telling the stories of the people involved; and mostly, if you appreciate the balanced, independent and impartial manner in which our stories are told – we will look forward to your support.</p>\n<p><strong>Nonprofit journalism is more important than ever. Look for an online donation page in 2017. In the meantime, if you’d like to support Inside Energy by check, please send donations to:</strong></p>\n<p>Inside Energy<br />\nc/o Rocky Mountain PBS<br />\n1089 Bannock Street<br />\nDenver, Co 80204</p>\n",
+   "protected": false
+  },
+  "excerpt": {
+   "rendered": "<p>We get many questions on how Inside Energy is funded. Inside Energy was originally funded by a $1.4-million two-year grant from the Corporation for Public Broadcasting. While our application for a third year of funding is pending, this model is not sustainable. Ultimately, IE will need to be supported by individuals, foundations, corporations, businesses and organizations [&hellip;]</p>\n",
+   "protected": false
+  },
+  "author": 2,
+  "featured_media": 0,
+  "parent": 0,
+  "menu_order": 0,
+  "comment_status": "open",
+  "ping_status": "open",
+  "template": "",
+  "meta": {
+   "footnotes": ""
+  },
+  "class_list": [
+   "post-47",
+   "page",
+   "type-page",
+   "status-publish",
+   "hentry"
+  ],
+  "_links": {
+   "self": [
+    {
+     "href": "https://insideenergy.org/wp-json/wp/v2/pages/47",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://insideenergy.org/wp-json/wp/v2/pages"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://insideenergy.org/wp-json/wp/v2/types/page"
+    }
+   ],
+   "author": [
+    {
+     "embeddable": true,
+     "href": "https://insideenergy.org/wp-json/wp/v2/users/2"
+    }
+   ],
+   "replies": [
+    {
+     "embeddable": true,
+     "href": "https://insideenergy.org/wp-json/wp/v2/comments?post=47"
+    }
+   ],
+   "version-history": [
+    {
+     "count": 0,
+     "href": "https://insideenergy.org/wp-json/wp/v2/pages/47/revisions"
+    }
+   ],
+   "wp:attachment": [
+    {
+     "href": "https://insideenergy.org/wp-json/wp/v2/media?parent=47"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 66,
+  "date": "2014-05-21T14:33:41",
+  "date_gmt": "2014-05-21T20:33:41",
+  "guid": {
+   "rendered": "http://www.insideenergy.org/?page_id=66"
+  },
+  "modified": "2016-12-07T16:19:09",
+  "modified_gmt": "2016-12-07T23:19:09",
+  "slug": "partners",
+  "status": "publish",
+  "type": "page",
+  "link": "https://insideenergy.org/partners/",
+  "title": {
+   "rendered": "Partners"
+  },
+  "content": {
+   "rendered": "<p>Inside Energy began as a public media collaboration across three Western states – Colorado, Wyoming and North Dakota. All have abundant and multiple forms of natural resources, making the topic of energy both critical and relevant to residents and local government.</p>\n<p>Partners across those states represent an array of award-winning public broadcasting entities and include:</p>\n<p style=\"text-align: left;\"><a href=\"http://www.rmpbs.org/home/\">Rocky Mountain PBS</a> and <a href=\"http://kuvo.org/\">KUVO Public Radio<img loading=\"lazy\" decoding=\"async\" class=\"wp-image-2700 alignleft\" src=\"http://insideenergy.org/wp-content/uploads/2014/04/CPB-Logo_Press-336x421.jpg\" alt=\"CPB Logo_Press\" width=\"204\" height=\"256\" srcset=\"https://insideenergy.org/wp-content/uploads/2014/04/CPB-Logo_Press-336x421.jpg 336w, https://insideenergy.org/wp-content/uploads/2014/04/CPB-Logo_Press.jpg 689w\" sizes=\"auto, (max-width: 204px) 100vw, 204px\" /></a></p>\n<p style=\"text-align: left;\"><a href=\"http://wyomingpublicmedia.org/\">Wyoming Public Media</a></p>\n<p style=\"text-align: left;\"><a href=\"http://www.wyomingpbs.org/\">Wyoming PBS</a></p>\n<p style=\"text-align: left;\"><a href=\"http://www.prairiepublic.org/\">Prairie Public</a></p>\n",
+   "protected": false
+  },
+  "excerpt": {
+   "rendered": "<p>Inside Energy began as a public media collaboration across three Western states – Colorado, Wyoming and North Dakota. All have abundant and multiple forms of natural resources, making the topic of energy both critical and relevant to residents and local government. Partners across those states represent an array of award-winning public broadcasting entities and include: [&hellip;]</p>\n",
+   "protected": false
+  },
+  "author": 2,
+  "featured_media": 0,
+  "parent": 0,
+  "menu_order": 0,
+  "comment_status": "open",
+  "ping_status": "open",
+  "template": "",
+  "meta": {
+   "footnotes": ""
+  },
+  "class_list": [
+   "post-66",
+   "page",
+   "type-page",
+   "status-publish",
+   "hentry"
+  ],
+  "_links": {
+   "self": [
+    {
+     "href": "https://insideenergy.org/wp-json/wp/v2/pages/66",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://insideenergy.org/wp-json/wp/v2/pages"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://insideenergy.org/wp-json/wp/v2/types/page"
+    }
+   ],
+   "author": [
+    {
+     "embeddable": true,
+     "href": "https://insideenergy.org/wp-json/wp/v2/users/2"
+    }
+   ],
+   "replies": [
+    {
+     "embeddable": true,
+     "href": "https://insideenergy.org/wp-json/wp/v2/comments?post=66"
+    }
+   ],
+   "version-history": [
+    {
+     "count": 0,
+     "href": "https://insideenergy.org/wp-json/wp/v2/pages/66/revisions"
+    }
+   ],
+   "wp:attachment": [
+    {
+     "href": "https://insideenergy.org/wp-json/wp/v2/media?parent=66"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 429,
+  "date": "2014-07-17T16:36:13",
+  "date_gmt": "2014-07-17T22:36:13",
+  "guid": {
+   "rendered": "http://www.insideenergy.org/?page_id=429"
+  },
+  "modified": "2014-08-07T12:39:10",
+  "modified_gmt": "2014-08-07T18:39:10",
+  "slug": "iframe-rmpbs",
+  "status": "publish",
+  "type": "page",
+  "link": "https://insideenergy.org/iframe-rmpbs/",
+  "title": {
+   "rendered": "iframe &#8211; rmpbs"
+  },
+  "content": {
+   "rendered": "",
+   "protected": false
+  },
+  "excerpt": {
+   "rendered": "",
+   "protected": false
+  },
+  "author": 2,
+  "featured_media": 0,
+  "parent": 0,
+  "menu_order": 0,
+  "comment_status": "open",
+  "ping_status": "closed",
+  "template": "iframe.php",
+  "meta": {
+   "footnotes": ""
+  },
+  "class_list": [
+   "post-429",
+   "page",
+   "type-page",
+   "status-publish",
+   "hentry"
+  ],
+  "_links": {
+   "self": [
+    {
+     "href": "https://insideenergy.org/wp-json/wp/v2/pages/429",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://insideenergy.org/wp-json/wp/v2/pages"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://insideenergy.org/wp-json/wp/v2/types/page"
+    }
+   ],
+   "author": [
+    {
+     "embeddable": true,
+     "href": "https://insideenergy.org/wp-json/wp/v2/users/2"
+    }
+   ],
+   "replies": [
+    {
+     "embeddable": true,
+     "href": "https://insideenergy.org/wp-json/wp/v2/comments?post=429"
+    }
+   ],
+   "version-history": [
+    {
+     "count": 0,
+     "href": "https://insideenergy.org/wp-json/wp/v2/pages/429/revisions"
+    }
+   ],
+   "wp:attachment": [
+    {
+     "href": "https://insideenergy.org/wp-json/wp/v2/media?parent=429"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 558,
+  "date": "2014-08-07T12:43:22",
+  "date_gmt": "2014-08-07T18:43:22",
+  "guid": {
+   "rendered": "http://www.insideenergy.org/?page_id=558"
+  },
+  "modified": "2014-08-07T12:43:22",
+  "modified_gmt": "2014-08-07T18:43:22",
+  "slug": "iframe-prairie-public",
+  "status": "publish",
+  "type": "page",
+  "link": "https://insideenergy.org/iframe-prairie-public/",
+  "title": {
+   "rendered": "iframe &#8211; prairie public"
+  },
+  "content": {
+   "rendered": "",
+   "protected": false
+  },
+  "excerpt": {
+   "rendered": "",
+   "protected": false
+  },
+  "author": 2,
+  "featured_media": 0,
+  "parent": 0,
+  "menu_order": 0,
+  "comment_status": "open",
+  "ping_status": "open",
+  "template": "iframe.php",
+  "meta": {
+   "footnotes": ""
+  },
+  "class_list": [
+   "post-558",
+   "page",
+   "type-page",
+   "status-publish",
+   "hentry"
+  ],
+  "_links": {
+   "self": [
+    {
+     "href": "https://insideenergy.org/wp-json/wp/v2/pages/558",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://insideenergy.org/wp-json/wp/v2/pages"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://insideenergy.org/wp-json/wp/v2/types/page"
+    }
+   ],
+   "author": [
+    {
+     "embeddable": true,
+     "href": "https://insideenergy.org/wp-json/wp/v2/users/2"
+    }
+   ],
+   "replies": [
+    {
+     "embeddable": true,
+     "href": "https://insideenergy.org/wp-json/wp/v2/comments?post=558"
+    }
+   ],
+   "version-history": [
+    {
+     "count": 0,
+     "href": "https://insideenergy.org/wp-json/wp/v2/pages/558/revisions"
+    }
+   ],
+   "wp:attachment": [
+    {
+     "href": "https://insideenergy.org/wp-json/wp/v2/media?parent=558"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 559,
+  "date": "2014-08-07T13:37:30",
+  "date_gmt": "2014-08-07T19:37:30",
+  "guid": {
+   "rendered": "http://www.insideenergy.org/?page_id=559"
+  },
+  "modified": "2014-08-07T13:37:30",
+  "modified_gmt": "2014-08-07T19:37:30",
+  "slug": "iframe-cpt",
+  "status": "publish",
+  "type": "page",
+  "link": "https://insideenergy.org/iframe-cpt/",
+  "title": {
+   "rendered": "iframe &#8211; cpt"
+  },
+  "content": {
+   "rendered": "",
+   "protected": false
+  },
+  "excerpt": {
+   "rendered": "",
+   "protected": false
+  },
+  "author": 2,
+  "featured_media": 0,
+  "parent": 0,
+  "menu_order": 0,
+  "comment_status": "open",
+  "ping_status": "open",
+  "template": "iframe.php",
+  "meta": {
+   "footnotes": ""
+  },
+  "class_list": [
+   "post-559",
+   "page",
+   "type-page",
+   "status-publish",
+   "hentry"
+  ],
+  "_links": {
+   "self": [
+    {
+     "href": "https://insideenergy.org/wp-json/wp/v2/pages/559",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://insideenergy.org/wp-json/wp/v2/pages"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://insideenergy.org/wp-json/wp/v2/types/page"
+    }
+   ],
+   "author": [
+    {
+     "embeddable": true,
+     "href": "https://insideenergy.org/wp-json/wp/v2/users/2"
+    }
+   ],
+   "replies": [
+    {
+     "embeddable": true,
+     "href": "https://insideenergy.org/wp-json/wp/v2/comments?post=559"
+    }
+   ],
+   "version-history": [
+    {
+     "count": 0,
+     "href": "https://insideenergy.org/wp-json/wp/v2/pages/559/revisions"
+    }
+   ],
+   "wp:attachment": [
+    {
+     "href": "https://insideenergy.org/wp-json/wp/v2/media?parent=559"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 560,
+  "date": "2014-08-07T13:46:39",
+  "date_gmt": "2014-08-07T19:46:39",
+  "guid": {
+   "rendered": "http://www.insideenergy.org/?page_id=560"
+  },
+  "modified": "2016-02-19T13:35:35",
+  "modified_gmt": "2016-02-19T20:35:35",
+  "slug": "iframe-wyoming-pbs",
+  "status": "publish",
+  "type": "page",
+  "link": "https://insideenergy.org/iframe-wyoming-pbs/",
+  "title": {
+   "rendered": "iframe &#8211; wyoming pbs"
+  },
+  "content": {
+   "rendered": "",
+   "protected": false
+  },
+  "excerpt": {
+   "rendered": "",
+   "protected": false
+  },
+  "author": 2,
+  "featured_media": 0,
+  "parent": 0,
+  "menu_order": 0,
+  "comment_status": "open",
+  "ping_status": "open",
+  "template": "iframe-hearkensupport.php",
+  "meta": {
+   "footnotes": ""
+  },
+  "class_list": [
+   "post-560",
+   "page",
+   "type-page",
+   "status-publish",
+   "hentry"
+  ],
+  "_links": {
+   "self": [
+    {
+     "href": "https://insideenergy.org/wp-json/wp/v2/pages/560",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://insideenergy.org/wp-json/wp/v2/pages"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://insideenergy.org/wp-json/wp/v2/types/page"
+    }
+   ],
+   "author": [
+    {
+     "embeddable": true,
+     "href": "https://insideenergy.org/wp-json/wp/v2/users/2"
+    }
+   ],
+   "replies": [
+    {
+     "embeddable": true,
+     "href": "https://insideenergy.org/wp-json/wp/v2/comments?post=560"
+    }
+   ],
+   "version-history": [
+    {
+     "count": 0,
+     "href": "https://insideenergy.org/wp-json/wp/v2/pages/560/revisions"
+    }
+   ],
+   "wp:attachment": [
+    {
+     "href": "https://insideenergy.org/wp-json/wp/v2/media?parent=560"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 603,
+  "date": "2014-08-18T13:49:42",
+  "date_gmt": "2014-08-18T19:49:42",
+  "guid": {
+   "rendered": "http://www.insideenergy.org/?page_id=603"
+  },
+  "modified": "2014-08-18T13:49:42",
+  "modified_gmt": "2014-08-18T19:49:42",
+  "slug": "iframe-wyoming-public-media",
+  "status": "publish",
+  "type": "page",
+  "link": "https://insideenergy.org/iframe-wyoming-public-media/",
+  "title": {
+   "rendered": "iframe &#8211; wyoming public media"
+  },
+  "content": {
+   "rendered": "",
+   "protected": false
+  },
+  "excerpt": {
+   "rendered": "",
+   "protected": false
+  },
+  "author": 2,
+  "featured_media": 0,
+  "parent": 0,
+  "menu_order": 0,
+  "comment_status": "open",
+  "ping_status": "open",
+  "template": "iframe.php",
+  "meta": {
+   "footnotes": ""
+  },
+  "class_list": [
+   "post-603",
+   "page",
+   "type-page",
+   "status-publish",
+   "hentry"
+  ],
+  "_links": {
+   "self": [
+    {
+     "href": "https://insideenergy.org/wp-json/wp/v2/pages/603",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://insideenergy.org/wp-json/wp/v2/pages"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://insideenergy.org/wp-json/wp/v2/types/page"
+    }
+   ],
+   "author": [
+    {
+     "embeddable": true,
+     "href": "https://insideenergy.org/wp-json/wp/v2/users/2"
+    }
+   ],
+   "replies": [
+    {
+     "embeddable": true,
+     "href": "https://insideenergy.org/wp-json/wp/v2/comments?post=603"
+    }
+   ],
+   "version-history": [
+    {
+     "count": 0,
+     "href": "https://insideenergy.org/wp-json/wp/v2/pages/603/revisions"
+    }
+   ],
+   "wp:attachment": [
+    {
+     "href": "https://insideenergy.org/wp-json/wp/v2/media?parent=603"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 1599,
+  "date": "2015-02-05T13:30:03",
+  "date_gmt": "2015-02-05T20:30:03",
+  "guid": {
+   "rendered": "http://www.insideenergy.org/?page_id=1599"
+  },
+  "modified": "2017-07-24T11:24:25",
+  "modified_gmt": "2017-07-24T17:24:25",
+  "slug": "contact",
+  "status": "publish",
+  "type": "page",
+  "link": "https://insideenergy.org/contact/",
+  "title": {
+   "rendered": "Contact Us"
+  },
+  "content": {
+   "rendered": "<h3></h3>\n<p>General information: <a href=\"mailto:Info@insideenergy.org\">Info@insideenergy.org</a></p>\n<p>Send us your energy questions: <a href=\"mailto:Ask@insideenergy.org\">Ask@insideenergy.org</a></p>\n<p>Inside Energy<br />\nc/o Rocky Mountain PBS<br />\n1089 Bannock Street<br />\nDenver, CO 80204</p>\n<p>303-620-5709</p>\n<p>You can also contact us with this form:</p>\n<style  type=\"text/css\" media=\"screen\">.CleanContact { width:100% !important; text-align: left; display: block; border:0; padding-top: 1em; margin-bottom:2em; }\n.CleanContact input[type=\"text\"] { width: 50%; margin-bottom: 1em; }\n.CleanContact label { clear: both; display: block; text-align: left; margin-bottom:0.25em; }\n.CleanContact textarea { width: 85%; height: 15em; margin-bottom: 1em; font-size: 1.2em}\n.CleanContact label em { font-weight: bold; font-style: normal; color: red; }\n.CleanContact_msg { font-weight: bold;  padding: 1em; -moz-border-radius: 5px; -webkit-border-radius: 5px;  }\n.CleanContact_msg.ok { background-color: #8dff87; border: solid 1px #e6f4d7; color: #000; margin: 2em 0 2em 0;}\n.CleanContact_msg.err { background-color: #ff9595; border: solid 1px #fff; color: #000;}\n\n@media (max-width: 768px) {\n  .CleanContact input[type=\"text\"],\n  .CleanContact textarea {\n    width:95% !important;\n  }\n}\n</style><input type=\"hidden\" id=\"str_clean_contact_send\" value=\"Send\" /><input type=\"hidden\" id=\"str_clean_contact_error\" value=\"Error\" /><input type=\"hidden\" id=\"str_clean_contact_name\" value=\"Name\" /><input type=\"hidden\" id=\"str_clean_contact_email\" value=\"Your e-mail address\" /><input type=\"hidden\" id=\"str_clean_contact_subject\" value=\"Subject\" /><input type=\"hidden\" id=\"str_clean_contact_body\" value=\"Message\" /><a name=\"clean_contact\"></a><script src=\"https://insideenergy.org/wp-content/themes/largo/lib/clean-contact/fieldset.js\" type=\"text/javascript\"></script><script type=\"text/javascript\">clean_contact_form();</script>\n<noscript><p class=\"CleanContact_msg err\">Sorry, due to anti-spam measures, this contact form requires that javascript be enabled on your browser.</p></noscript>\n",
+   "protected": false
+  },
+  "excerpt": {
+   "rendered": "<p>General information: Info@insideenergy.org Send us your energy questions: Ask@insideenergy.org Inside Energy c/o Rocky Mountain PBS 1089 Bannock Street Denver, CO 80204 303-620-5709 You can also contact us with this form:</p>\n",
+   "protected": false
+  },
+  "author": 1503522,
+  "featured_media": 0,
+  "parent": 0,
+  "menu_order": 0,
+  "comment_status": "open",
+  "ping_status": "open",
+  "template": "",
+  "meta": {
+   "footnotes": ""
+  },
+  "class_list": [
+   "post-1599",
+   "page",
+   "type-page",
+   "status-publish",
+   "hentry"
+  ],
+  "_links": {
+   "self": [
+    {
+     "href": "https://insideenergy.org/wp-json/wp/v2/pages/1599",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://insideenergy.org/wp-json/wp/v2/pages"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://insideenergy.org/wp-json/wp/v2/types/page"
+    }
+   ],
+   "author": [
+    {
+     "embeddable": true,
+     "href": "https://insideenergy.org/wp-json/wp/v2/users/1503522"
+    }
+   ],
+   "replies": [
+    {
+     "embeddable": true,
+     "href": "https://insideenergy.org/wp-json/wp/v2/comments?post=1599"
+    }
+   ],
+   "version-history": [
+    {
+     "count": 0,
+     "href": "https://insideenergy.org/wp-json/wp/v2/pages/1599/revisions"
+    }
+   ],
+   "wp:attachment": [
+    {
+     "href": "https://insideenergy.org/wp-json/wp/v2/media?parent=1599"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 2137,
+  "date": "2015-06-17T10:41:55",
+  "date_gmt": "2015-06-17T16:41:55",
+  "guid": {
+   "rendered": "http://www.insideenergy.org/?page_id=2137"
+  },
+  "modified": "2015-06-17T10:41:55",
+  "modified_gmt": "2015-06-17T16:41:55",
+  "slug": "terms-of-use",
+  "status": "publish",
+  "type": "page",
+  "link": "https://insideenergy.org/terms-of-use/",
+  "title": {
+   "rendered": "Terms Of Use"
+  },
+  "content": {
+   "rendered": "<h3><strong>AGREEMENT TO SHARE INSIDE ENERGY CONTENT</strong></h3>\n<p>Effective Date: June 15, 2015</p>\n<p>This Agreement is between ROCKY MOUNTAIN PUBLIC BROADCASTING NETWORK INC., a Colorado nonprofit corporation (“RMPBN”), and any entity (“You”) wishing to use, exhibit, display, print, reproduce, televise, broadcast and distribute in any medium now existing or hereafter created (“Share”), any content copyrighted by Inside Energy.</p>\n<p>By Sharing Inside Energy content (“IE Content”) You agree to the terms and conditions of this Agreement, which may change from time to time as set forth in the “Amendments”.</p>\n<p><strong>Rules of Sharing</strong></p>\n<p>RMPBN grants to You a nonexclusive, perpetual, worldwide right to Share Inside Energy Content. This right shall extend only to Your own “Network”. Your Network includes all media and formats whether now known or hereafter created that You own at least a majority of, and could include websites, radio and television, but does not include those owned or operated by partners, collaborators, or other associates.</p>\n<p>You shall only have the right to Share IE Content that has been previously published or broadcast by Inside Energy. You shall have no right to Share IE Content that has been modified or derived in any way from the original content. RMPBN agrees not to forbid you from making technical modifications necessary for You to Share the IE Content on Your Network.</p>\n<p>If You Share any IE Content on radio or television, You must include an on-air tag after the presentation of such content. If You Share any IE Content online You must include a written tag with such content. The on-air or written tag shall include: i) an identification of the individual creator(s) of the IE Content and any others designated to receive attribution, in any reasonable manner (including by pseudonym if designated); ii) a copyright notice indicating Inside Energy as the copyright holder; iii) a notice that the IE Content has been aired or published with permission from RMPBN and that Inside Energy is a public media collaboration focused on America’s energy issues (written tags shall include URLs or hyperlinks to the original publication, RMPBN’s website (<a href=\"http://www.rmpbs.org\">www.rmpbs.org</a>), Inside Energy’s website (<a href=\"http://insideenergy.org/\">http://insideenergy.org/</a>), and a copy of this Agreement); iv) a notice that refers to the disclaimer of warranties below.</p>\n<p><strong>Cost</strong></p>\n<p>At this time, there shall be no cost to You associated with Using IE Content. However, RMPBN reserves the right to require you to pay a reasonable fee for Sharing IE Content if RMPBN’s funding from the Corporation for Public Broadcasting (“CPB”) becomes insufficient for RMPBN to operate Inside Energy on those funds alone.</p>\n<p><strong>Disclaimer of Warranties and Limitation of Liability</strong></p>\n<p>RMPBN offers the IE Content as-is and as-available, and makes no representations or warranties of any kind concerning the IE Content, whether express, implied, statutory, or other. This includes, without limitation, warranties of title, merchantability, fitness for a particular purpose, non-infringement, absence of latent or other defects, accuracy, or the presence or absence of errors, whether or not known or discoverable. Where disclaimers of warranties are not allowed in full or in part, this disclaimer may not apply to You.</p>\n<p>To the extent possible, in no event will RMPBN be liable to You on any legal or equitable theory or otherwise for any direct, special, indirect, incidental, consequential, punitive, exemplary, or other losses, costs, expenses, or damages arising out of this Agreement or use of the IE Content, even if the RMPBN has been advised of the possibility of such losses, costs, expenses, or damages. Where a limitation of liability is not allowed in full or in part, this limitation may not apply to You.</p>\n<p><strong>Disputes/Governing Law</strong></p>\n<p>Any disputes arising under this Agreement will be governed by Colorado law without regard to its choice of law provisions. Both parties consent to the exclusive jurisdiction of State and Federal courts located in Denver, Colorado for the resolution of disputes arising under this Agreement.</p>\n<p><strong>Severability</strong></p>\n<p>To the extent possible, if any provision of this MOU is deemed unenforceable, it shall be automatically reformed to the minimum extent necessary to make it enforceable. If the provision cannot be reformed, it shall be severed from this MOU without affecting the enforceability of the remaining terms and conditions.</p>\n<p><strong>Questions</strong></p>\n<p>If you have any questions about this Agreement, contact <a href=\"mailto:compliance@rmpbs.org\">compliance@rmpbs.org</a>.</p>\n<p><strong>Amendments – Reserved</strong></p>\n",
+   "protected": false
+  },
+  "excerpt": {
+   "rendered": "<p>AGREEMENT TO SHARE INSIDE ENERGY CONTENT Effective Date: June 15, 2015 This Agreement is between ROCKY MOUNTAIN PUBLIC BROADCASTING NETWORK INC., a Colorado nonprofit corporation (“RMPBN”), and any entity (“You”) wishing to use, exhibit, display, print, reproduce, televise, broadcast and distribute in any medium now existing or hereafter created (“Share”), any content copyrighted by Inside [&hellip;]</p>\n",
+   "protected": false
+  },
+  "author": 500009,
+  "featured_media": 0,
+  "parent": 0,
+  "menu_order": 0,
+  "comment_status": "open",
+  "ping_status": "open",
+  "template": "",
+  "meta": {
+   "footnotes": ""
+  },
+  "class_list": [
+   "post-2137",
+   "page",
+   "type-page",
+   "status-publish",
+   "hentry"
+  ],
+  "_links": {
+   "self": [
+    {
+     "href": "https://insideenergy.org/wp-json/wp/v2/pages/2137",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://insideenergy.org/wp-json/wp/v2/pages"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://insideenergy.org/wp-json/wp/v2/types/page"
+    }
+   ],
+   "author": [
+    {
+     "embeddable": true,
+     "href": "https://insideenergy.org/wp-json/wp/v2/users/500009"
+    }
+   ],
+   "replies": [
+    {
+     "embeddable": true,
+     "href": "https://insideenergy.org/wp-json/wp/v2/comments?post=2137"
+    }
+   ],
+   "version-history": [
+    {
+     "count": 0,
+     "href": "https://insideenergy.org/wp-json/wp/v2/pages/2137/revisions"
+    }
+   ],
+   "wp:attachment": [
+    {
+     "href": "https://insideenergy.org/wp-json/wp/v2/media?parent=2137"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ }
+]

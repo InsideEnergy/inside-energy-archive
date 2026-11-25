@@ -1,0 +1,452 @@
+[
+ {
+  "id": 28,
+  "count": 399,
+  "description": "",
+  "link": "https://insideenergy.org/category/making-energy/",
+  "name": "Making Energy",
+  "slug": "making-energy",
+  "taxonomy": "category",
+  "parent": 0,
+  "meta": [],
+  "_links": {
+   "self": [
+    {
+     "href": "https://insideenergy.org/wp-json/wp/v2/categories/28",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://insideenergy.org/wp-json/wp/v2/categories"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://insideenergy.org/wp-json/wp/v2/taxonomies/category"
+    }
+   ],
+   "wp:post_type": [
+    {
+     "href": "https://insideenergy.org/wp-json/wp/v2/posts?categories=28"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 29,
+  "count": 111,
+  "description": "",
+  "link": "https://insideenergy.org/category/moving-energy/",
+  "name": "Moving Energy",
+  "slug": "moving-energy",
+  "taxonomy": "category",
+  "parent": 0,
+  "meta": [],
+  "_links": {
+   "self": [
+    {
+     "href": "https://insideenergy.org/wp-json/wp/v2/categories/29",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://insideenergy.org/wp-json/wp/v2/categories"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://insideenergy.org/wp-json/wp/v2/taxonomies/category"
+    }
+   ],
+   "wp:post_type": [
+    {
+     "href": "https://insideenergy.org/wp-json/wp/v2/posts?categories=29"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 30,
+  "count": 110,
+  "description": "",
+  "link": "https://insideenergy.org/category/using-energy/",
+  "name": "Using Energy",
+  "slug": "using-energy",
+  "taxonomy": "category",
+  "parent": 0,
+  "meta": [],
+  "_links": {
+   "self": [
+    {
+     "href": "https://insideenergy.org/wp-json/wp/v2/categories/30",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://insideenergy.org/wp-json/wp/v2/categories"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://insideenergy.org/wp-json/wp/v2/taxonomies/category"
+    }
+   ],
+   "wp:post_type": [
+    {
+     "href": "https://insideenergy.org/wp-json/wp/v2/posts?categories=30"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 31,
+  "count": 74,
+  "description": "",
+  "link": "https://insideenergy.org/category/ie-investigations/",
+  "name": "IE Investigations",
+  "slug": "ie-investigations",
+  "taxonomy": "category",
+  "parent": 0,
+  "meta": [],
+  "_links": {
+   "self": [
+    {
+     "href": "https://insideenergy.org/wp-json/wp/v2/categories/31",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://insideenergy.org/wp-json/wp/v2/categories"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://insideenergy.org/wp-json/wp/v2/taxonomies/category"
+    }
+   ],
+   "wp:post_type": [
+    {
+     "href": "https://insideenergy.org/wp-json/wp/v2/posts?categories=31"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 33,
+  "count": 75,
+  "description": "",
+  "link": "https://insideenergy.org/category/video/",
+  "name": "Video",
+  "slug": "video",
+  "taxonomy": "category",
+  "parent": 0,
+  "meta": [],
+  "_links": {
+   "self": [
+    {
+     "href": "https://insideenergy.org/wp-json/wp/v2/categories/33",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://insideenergy.org/wp-json/wp/v2/categories"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://insideenergy.org/wp-json/wp/v2/taxonomies/category"
+    }
+   ],
+   "wp:post_type": [
+    {
+     "href": "https://insideenergy.org/wp-json/wp/v2/posts?categories=33"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 43,
+  "count": 674,
+  "description": "",
+  "link": "https://insideenergy.org/category/inside-energy-news/",
+  "name": "Inside Energy News",
+  "slug": "inside-energy-news",
+  "taxonomy": "category",
+  "parent": 0,
+  "meta": [],
+  "_links": {
+   "self": [
+    {
+     "href": "https://insideenergy.org/wp-json/wp/v2/categories/43",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://insideenergy.org/wp-json/wp/v2/categories"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://insideenergy.org/wp-json/wp/v2/taxonomies/category"
+    }
+   ],
+   "wp:post_type": [
+    {
+     "href": "https://insideenergy.org/wp-json/wp/v2/posts?categories=43"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 65,
+  "count": 300,
+  "description": "",
+  "link": "https://insideenergy.org/category/audio/",
+  "name": "Audio",
+  "slug": "audio",
+  "taxonomy": "category",
+  "parent": 0,
+  "meta": [],
+  "_links": {
+   "self": [
+    {
+     "href": "https://insideenergy.org/wp-json/wp/v2/categories/65",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://insideenergy.org/wp-json/wp/v2/categories"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://insideenergy.org/wp-json/wp/v2/taxonomies/category"
+    }
+   ],
+   "wp:post_type": [
+    {
+     "href": "https://insideenergy.org/wp-json/wp/v2/posts?categories=65"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 521,
+  "count": 83,
+  "description": "Keep up on the energy beat with Inside Energy. Here's a list of the energy news our reporters and editors are reading.",
+  "link": "https://insideenergy.org/category/iereadfeed/",
+  "name": "IE Read Feed",
+  "slug": "iereadfeed",
+  "taxonomy": "category",
+  "parent": 0,
+  "meta": [],
+  "_links": {
+   "self": [
+    {
+     "href": "https://insideenergy.org/wp-json/wp/v2/categories/521",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://insideenergy.org/wp-json/wp/v2/categories"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://insideenergy.org/wp-json/wp/v2/taxonomies/category"
+    }
+   ],
+   "wp:post_type": [
+    {
+     "href": "https://insideenergy.org/wp-json/wp/v2/posts?categories=521"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 677,
+  "count": 36,
+  "description": "",
+  "link": "https://insideenergy.org/category/energyextras/",
+  "name": "Energy Extras",
+  "slug": "energyextras",
+  "taxonomy": "category",
+  "parent": 0,
+  "meta": [],
+  "_links": {
+   "self": [
+    {
+     "href": "https://insideenergy.org/wp-json/wp/v2/categories/677",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://insideenergy.org/wp-json/wp/v2/categories"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://insideenergy.org/wp-json/wp/v2/taxonomies/category"
+    }
+   ],
+   "wp:post_type": [
+    {
+     "href": "https://insideenergy.org/wp-json/wp/v2/posts?categories=677"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 1283,
+  "count": 0,
+  "description": "",
+  "link": "https://insideenergy.org/category/newsletter/",
+  "name": "Newsletter",
+  "slug": "newsletter",
+  "taxonomy": "category",
+  "parent": 0,
+  "meta": [],
+  "_links": {
+   "self": [
+    {
+     "href": "https://insideenergy.org/wp-json/wp/v2/categories/1283",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://insideenergy.org/wp-json/wp/v2/categories"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://insideenergy.org/wp-json/wp/v2/taxonomies/category"
+    }
+   ],
+   "wp:post_type": [
+    {
+     "href": "https://insideenergy.org/wp-json/wp/v2/posts?categories=1283"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ }
+]

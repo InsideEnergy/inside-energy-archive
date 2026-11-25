@@ -1,0 +1,7 @@
+media/
+audio/
+site/
+data/download_log.txt
+.DS_Store
+media_web/
+.deploy/

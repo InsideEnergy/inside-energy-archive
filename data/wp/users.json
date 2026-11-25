@@ -1,0 +1,643 @@
+[
+ {
+  "id": 2,
+  "name": "Project Largo Administrator",
+  "url": "http://largoproject.org",
+  "description": "Just your friendly Project Largo network administrator.",
+  "link": "https://insideenergy.org/author/largoproject/",
+  "slug": "largoproject",
+  "avatar_urls": {
+   "24": "https://secure.gravatar.com/avatar/d29ce8021a849436ccb547d407f3a396d72a4a49a1f6a37d4231af80314b1e93?s=24&d=mm&r=g",
+   "48": "https://secure.gravatar.com/avatar/d29ce8021a849436ccb547d407f3a396d72a4a49a1f6a37d4231af80314b1e93?s=48&d=mm&r=g",
+   "96": "https://secure.gravatar.com/avatar/d29ce8021a849436ccb547d407f3a396d72a4a49a1f6a37d4231af80314b1e93?s=96&d=mm&r=g"
+  },
+  "meta": [],
+  "_links": {
+   "self": [
+    {
+     "href": "https://insideenergy.org/wp-json/wp/v2/users/2"
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://insideenergy.org/wp-json/wp/v2/users"
+    }
+   ]
+  }
+ },
+ {
+  "id": 31014,
+  "name": "Laura Frank",
+  "url": "http://www.inewsnetwork.org",
+  "description": "Laura Frank is the executive director of I-News, the Rocky Mountain Investigative News Network. Laura is a Denver native who spent 20 years at newspapers, radio and public television around the country, specializing in in-depth reporting that requires data analysis and deep public records research. She has trained hundreds of journalists for more than a dozen media organizations, including the nation’s largest newspaper company (Gannett). Her work has been recognized in both broadcast and print, including a regional Emmy for documentary production in 1990 and as a top-10 finalist for the Pulitzer Prize in 2007 at the Rocky Mountain News.",
+  "link": "https://insideenergy.org/author/lfrank/",
+  "slug": "lfrank",
+  "avatar_urls": {
+   "24": "https://secure.gravatar.com/avatar/cf3913c74071a237ba9dbda1c684b1153c5f10a90970280936c8f73b34dc5459?s=24&d=mm&r=g",
+   "48": "https://secure.gravatar.com/avatar/cf3913c74071a237ba9dbda1c684b1153c5f10a90970280936c8f73b34dc5459?s=48&d=mm&r=g",
+   "96": "https://secure.gravatar.com/avatar/cf3913c74071a237ba9dbda1c684b1153c5f10a90970280936c8f73b34dc5459?s=96&d=mm&r=g"
+  },
+  "meta": [],
+  "_links": {
+   "self": [
+    {
+     "href": "https://insideenergy.org/wp-json/wp/v2/users/31014",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://insideenergy.org/wp-json/wp/v2/users"
+    }
+   ]
+  }
+ },
+ {
+  "id": 450023,
+  "name": "Lee Hill",
+  "url": "",
+  "description": "",
+  "link": "https://insideenergy.org/author/lhill/",
+  "slug": "lhill",
+  "avatar_urls": {
+   "24": "https://secure.gravatar.com/avatar/b244f334877d865a5144f2925641c1cd9c3eeb0c247a02d7dba9d64495f351ff?s=24&d=mm&r=g",
+   "48": "https://secure.gravatar.com/avatar/b244f334877d865a5144f2925641c1cd9c3eeb0c247a02d7dba9d64495f351ff?s=48&d=mm&r=g",
+   "96": "https://secure.gravatar.com/avatar/b244f334877d865a5144f2925641c1cd9c3eeb0c247a02d7dba9d64495f351ff?s=96&d=mm&r=g"
+  },
+  "meta": [],
+  "_links": {
+   "self": [
+    {
+     "href": "https://insideenergy.org/wp-json/wp/v2/users/450023",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://insideenergy.org/wp-json/wp/v2/users"
+    }
+   ]
+  }
+ },
+ {
+  "id": 450028,
+  "name": "Alisa Barba",
+  "url": "",
+  "description": "Alisa Barba is Inside Energy's Executive Editor. She worked for NPR as a regional bureau chief for 12 years and also edited Fronteras, a public radio collaboration along the southwest border.",
+  "link": "https://insideenergy.org/author/abarba/",
+  "slug": "abarba",
+  "avatar_urls": {
+   "24": "https://secure.gravatar.com/avatar/b53fc2c908764b667a61c7bbba6ee2c2267e460925ae446d1ac2733d0db04f6b?s=24&d=mm&r=g",
+   "48": "https://secure.gravatar.com/avatar/b53fc2c908764b667a61c7bbba6ee2c2267e460925ae446d1ac2733d0db04f6b?s=48&d=mm&r=g",
+   "96": "https://secure.gravatar.com/avatar/b53fc2c908764b667a61c7bbba6ee2c2267e460925ae446d1ac2733d0db04f6b?s=96&d=mm&r=g"
+  },
+  "meta": [],
+  "_links": {
+   "self": [
+    {
+     "href": "https://insideenergy.org/wp-json/wp/v2/users/450028",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://insideenergy.org/wp-json/wp/v2/users"
+    }
+   ]
+  }
+ },
+ {
+  "id": 500009,
+  "name": "Jordan Wirfs-Brock",
+  "url": "",
+  "description": "Jordan Wirfs-Brock was Inside Energy's first data journalist, based in Colorado. Now she's living in the San Juan Islands, but is still helping us out. When she's not wrangling data, she enjoys running up and down mountains, doodling, playing board games and brewing beer.",
+  "link": "https://insideenergy.org/author/jbrock/",
+  "slug": "jbrock",
+  "avatar_urls": {
+   "24": "https://secure.gravatar.com/avatar/9a7f1f4af7f3c25e8248c0a973201ec65d103815681333bc861e5c47521cb5b0?s=24&d=mm&r=g",
+   "48": "https://secure.gravatar.com/avatar/9a7f1f4af7f3c25e8248c0a973201ec65d103815681333bc861e5c47521cb5b0?s=48&d=mm&r=g",
+   "96": "https://secure.gravatar.com/avatar/9a7f1f4af7f3c25e8248c0a973201ec65d103815681333bc861e5c47521cb5b0?s=96&d=mm&r=g"
+  },
+  "meta": [],
+  "_links": {
+   "self": [
+    {
+     "href": "https://insideenergy.org/wp-json/wp/v2/users/500009",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://insideenergy.org/wp-json/wp/v2/users"
+    }
+   ]
+  }
+ },
+ {
+  "id": 500010,
+  "name": "Dan Boyce",
+  "url": "",
+  "description": "Dan Boyce is Inside Energy's Colorado-based reporter.  He's a native Montanan and worked previously at Montana Public Radio.",
+  "link": "https://insideenergy.org/author/dboyce/",
+  "slug": "dboyce",
+  "avatar_urls": {
+   "24": "https://secure.gravatar.com/avatar/488957f4e0184a126664f99154e629b350b6276798d96949e60e2e7d4c994e76?s=24&d=mm&r=g",
+   "48": "https://secure.gravatar.com/avatar/488957f4e0184a126664f99154e629b350b6276798d96949e60e2e7d4c994e76?s=48&d=mm&r=g",
+   "96": "https://secure.gravatar.com/avatar/488957f4e0184a126664f99154e629b350b6276798d96949e60e2e7d4c994e76?s=96&d=mm&r=g"
+  },
+  "meta": [],
+  "_links": {
+   "self": [
+    {
+     "href": "https://insideenergy.org/wp-json/wp/v2/users/500010",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://insideenergy.org/wp-json/wp/v2/users"
+    }
+   ]
+  }
+ },
+ {
+  "id": 500011,
+  "name": "Jane Palmer",
+  "url": "",
+  "description": "",
+  "link": "https://insideenergy.org/author/janepalmer/",
+  "slug": "janepalmer",
+  "avatar_urls": {
+   "24": "https://secure.gravatar.com/avatar/d6195786672649638ae3433341aadd7266defd7148b51694e6bdcfa2ef24634b?s=24&d=mm&r=g",
+   "48": "https://secure.gravatar.com/avatar/d6195786672649638ae3433341aadd7266defd7148b51694e6bdcfa2ef24634b?s=48&d=mm&r=g",
+   "96": "https://secure.gravatar.com/avatar/d6195786672649638ae3433341aadd7266defd7148b51694e6bdcfa2ef24634b?s=96&d=mm&r=g"
+  },
+  "meta": [],
+  "_links": {
+   "self": [
+    {
+     "href": "https://insideenergy.org/wp-json/wp/v2/users/500011",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://insideenergy.org/wp-json/wp/v2/users"
+    }
+   ]
+  }
+ },
+ {
+  "id": 500017,
+  "name": "Grace Hood",
+  "url": "http://www.kunc.org",
+  "description": "",
+  "link": "https://insideenergy.org/author/gracehood/",
+  "slug": "gracehood",
+  "avatar_urls": {
+   "24": "https://secure.gravatar.com/avatar/9ac64a4abad134ecd30d82170bc88135927e13d7f49e261c7f1c43879ae35fbf?s=24&d=mm&r=g",
+   "48": "https://secure.gravatar.com/avatar/9ac64a4abad134ecd30d82170bc88135927e13d7f49e261c7f1c43879ae35fbf?s=48&d=mm&r=g",
+   "96": "https://secure.gravatar.com/avatar/9ac64a4abad134ecd30d82170bc88135927e13d7f49e261c7f1c43879ae35fbf?s=96&d=mm&r=g"
+  },
+  "meta": [],
+  "_links": {
+   "self": [
+    {
+     "href": "https://insideenergy.org/wp-json/wp/v2/users/500017",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://insideenergy.org/wp-json/wp/v2/users"
+    }
+   ]
+  }
+ },
+ {
+  "id": 500024,
+  "name": "Emily Guerin",
+  "url": "",
+  "description": "Emily Guerin was Inside Energy's first reporter in North Dakota, based at Prairie Public Broadcasting in Bismarck. Currently Emily is the environmental reporter for KPCC in Los Angeles.",
+  "link": "https://insideenergy.org/author/emilyg/",
+  "slug": "emilyg",
+  "avatar_urls": {
+   "24": "https://secure.gravatar.com/avatar/1dc55ab01715ea01bf181049f6a79b983d43fb879aa71e4f671fb2457af407d0?s=24&d=mm&r=g",
+   "48": "https://secure.gravatar.com/avatar/1dc55ab01715ea01bf181049f6a79b983d43fb879aa71e4f671fb2457af407d0?s=48&d=mm&r=g",
+   "96": "https://secure.gravatar.com/avatar/1dc55ab01715ea01bf181049f6a79b983d43fb879aa71e4f671fb2457af407d0?s=96&d=mm&r=g"
+  },
+  "meta": [],
+  "_links": {
+   "self": [
+    {
+     "href": "https://insideenergy.org/wp-json/wp/v2/users/500024",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://insideenergy.org/wp-json/wp/v2/users"
+    }
+   ]
+  }
+ },
+ {
+  "id": 500033,
+  "name": "Stephanie Joyce, Wyoming Public Radio",
+  "url": "",
+  "description": "",
+  "link": "https://insideenergy.org/author/sjoyce/",
+  "slug": "sjoyce",
+  "avatar_urls": {
+   "24": "https://secure.gravatar.com/avatar/07701b41e25c58d8e0d73a90d9175631d52663fc4731d1c618580c12c6770085?s=24&d=mm&r=g",
+   "48": "https://secure.gravatar.com/avatar/07701b41e25c58d8e0d73a90d9175631d52663fc4731d1c618580c12c6770085?s=48&d=mm&r=g",
+   "96": "https://secure.gravatar.com/avatar/07701b41e25c58d8e0d73a90d9175631d52663fc4731d1c618580c12c6770085?s=96&d=mm&r=g"
+  },
+  "meta": [],
+  "_links": {
+   "self": [
+    {
+     "href": "https://insideenergy.org/wp-json/wp/v2/users/500033",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://insideenergy.org/wp-json/wp/v2/users"
+    }
+   ]
+  }
+ },
+ {
+  "id": 500038,
+  "name": "laurenseaton",
+  "url": "",
+  "description": "",
+  "link": "https://insideenergy.org/author/laurenseaton/",
+  "slug": "laurenseaton",
+  "avatar_urls": {
+   "24": "https://secure.gravatar.com/avatar/5568b0b966785d6c7f5565ad30a87843b8582e4dc2e9c56f4ae32d28d6815f4b?s=24&d=mm&r=g",
+   "48": "https://secure.gravatar.com/avatar/5568b0b966785d6c7f5565ad30a87843b8582e4dc2e9c56f4ae32d28d6815f4b?s=48&d=mm&r=g",
+   "96": "https://secure.gravatar.com/avatar/5568b0b966785d6c7f5565ad30a87843b8582e4dc2e9c56f4ae32d28d6815f4b?s=96&d=mm&r=g"
+  },
+  "meta": [],
+  "_links": {
+   "self": [
+    {
+     "href": "https://insideenergy.org/wp-json/wp/v2/users/500038"
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://insideenergy.org/wp-json/wp/v2/users"
+    }
+   ]
+  }
+ },
+ {
+  "id": 500957,
+  "name": "Leigh Paterson",
+  "url": "",
+  "description": "Leigh Paterson is a reporter for Inside Energy, based in Wyoming.",
+  "link": "https://insideenergy.org/author/leighp/",
+  "slug": "leighp",
+  "avatar_urls": {
+   "24": "https://secure.gravatar.com/avatar/10d4b274b2566bf35e84160d8cb659c5a8f01712b2f389d8ab0ab61dc1900d82?s=24&d=mm&r=g",
+   "48": "https://secure.gravatar.com/avatar/10d4b274b2566bf35e84160d8cb659c5a8f01712b2f389d8ab0ab61dc1900d82?s=48&d=mm&r=g",
+   "96": "https://secure.gravatar.com/avatar/10d4b274b2566bf35e84160d8cb659c5a8f01712b2f389d8ab0ab61dc1900d82?s=96&d=mm&r=g"
+  },
+  "meta": [],
+  "_links": {
+   "self": [
+    {
+     "href": "https://insideenergy.org/wp-json/wp/v2/users/500957",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://insideenergy.org/wp-json/wp/v2/users"
+    }
+   ]
+  }
+ },
+ {
+  "id": 500962,
+  "name": "Lorne Matalon",
+  "url": "",
+  "description": "Lorne Matalon is a correspondent based at Marfa Public Radio, covering the border and the oil industry.",
+  "link": "https://insideenergy.org/author/lorne/",
+  "slug": "lorne",
+  "avatar_urls": {
+   "24": "https://secure.gravatar.com/avatar/9b752c8e107b8f4e4677275b0ef0b41e14eb101f4feb0f1599e4aabc353e08e6?s=24&d=mm&r=g",
+   "48": "https://secure.gravatar.com/avatar/9b752c8e107b8f4e4677275b0ef0b41e14eb101f4feb0f1599e4aabc353e08e6?s=48&d=mm&r=g",
+   "96": "https://secure.gravatar.com/avatar/9b752c8e107b8f4e4677275b0ef0b41e14eb101f4feb0f1599e4aabc353e08e6?s=96&d=mm&r=g"
+  },
+  "meta": [],
+  "_links": {
+   "self": [
+    {
+     "href": "https://insideenergy.org/wp-json/wp/v2/users/500962",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://insideenergy.org/wp-json/wp/v2/users"
+    }
+   ]
+  }
+ },
+ {
+  "id": 1503522,
+  "name": "Amber Rivera",
+  "url": "",
+  "description": "",
+  "link": "https://insideenergy.org/author/arivera/",
+  "slug": "arivera",
+  "avatar_urls": {
+   "24": "https://secure.gravatar.com/avatar/a2fb8e10feb05cab438b853027cea91b5b5b1f6e005b7a1a4806748c2337bd96?s=24&d=mm&r=g",
+   "48": "https://secure.gravatar.com/avatar/a2fb8e10feb05cab438b853027cea91b5b5b1f6e005b7a1a4806748c2337bd96?s=48&d=mm&r=g",
+   "96": "https://secure.gravatar.com/avatar/a2fb8e10feb05cab438b853027cea91b5b5b1f6e005b7a1a4806748c2337bd96?s=96&d=mm&r=g"
+  },
+  "meta": [],
+  "_links": {
+   "self": [
+    {
+     "href": "https://insideenergy.org/wp-json/wp/v2/users/1503522",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://insideenergy.org/wp-json/wp/v2/users"
+    }
+   ]
+  }
+ },
+ {
+  "id": 2562985,
+  "name": "Rebecca Jacobson",
+  "url": "",
+  "description": "Rebecca Jacobson is a video producer for Inside Energy. She's based in Denver.",
+  "link": "https://insideenergy.org/author/rjacobson/",
+  "slug": "rjacobson",
+  "avatar_urls": {
+   "24": "https://secure.gravatar.com/avatar/b8565fe0096b4ae4c815b92fc94ea8377c68f4163f39816365c704e8887f9a22?s=24&d=mm&r=g",
+   "48": "https://secure.gravatar.com/avatar/b8565fe0096b4ae4c815b92fc94ea8377c68f4163f39816365c704e8887f9a22?s=48&d=mm&r=g",
+   "96": "https://secure.gravatar.com/avatar/b8565fe0096b4ae4c815b92fc94ea8377c68f4163f39816365c704e8887f9a22?s=96&d=mm&r=g"
+  },
+  "meta": [],
+  "_links": {
+   "self": [
+    {
+     "href": "https://insideenergy.org/wp-json/wp/v2/users/2562985",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://insideenergy.org/wp-json/wp/v2/users"
+    }
+   ]
+  }
+ },
+ {
+  "id": 2619565,
+  "name": "eparks",
+  "url": "",
+  "description": "",
+  "link": "https://insideenergy.org/author/eparks/",
+  "slug": "eparks",
+  "avatar_urls": {
+   "24": "https://secure.gravatar.com/avatar/47d6573815d575a20bd42adfc7b4c311e4fe0c302cff6b2fb4946b5469d226b2?s=24&d=mm&r=g",
+   "48": "https://secure.gravatar.com/avatar/47d6573815d575a20bd42adfc7b4c311e4fe0c302cff6b2fb4946b5469d226b2?s=48&d=mm&r=g",
+   "96": "https://secure.gravatar.com/avatar/47d6573815d575a20bd42adfc7b4c311e4fe0c302cff6b2fb4946b5469d226b2?s=96&d=mm&r=g"
+  },
+  "meta": [],
+  "_links": {
+   "self": [
+    {
+     "href": "https://insideenergy.org/wp-json/wp/v2/users/2619565",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://insideenergy.org/wp-json/wp/v2/users"
+    }
+   ]
+  }
+ },
+ {
+  "id": 2620989,
+  "name": "Catherine Roberts",
+  "url": "",
+  "description": "",
+  "link": "https://insideenergy.org/author/catherine/",
+  "slug": "catherine",
+  "avatar_urls": {
+   "24": "https://secure.gravatar.com/avatar/690acf28e1d75768c028038a6052773cbdaed904ce0baab93dcee6ee93fcc1ee?s=24&d=mm&r=g",
+   "48": "https://secure.gravatar.com/avatar/690acf28e1d75768c028038a6052773cbdaed904ce0baab93dcee6ee93fcc1ee?s=48&d=mm&r=g",
+   "96": "https://secure.gravatar.com/avatar/690acf28e1d75768c028038a6052773cbdaed904ce0baab93dcee6ee93fcc1ee?s=96&d=mm&r=g"
+  },
+  "meta": [],
+  "_links": {
+   "self": [
+    {
+     "href": "https://insideenergy.org/wp-json/wp/v2/users/2620989",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://insideenergy.org/wp-json/wp/v2/users"
+    }
+   ]
+  }
+ },
+ {
+  "id": 2624239,
+  "name": "Amy Sisk",
+  "url": "",
+  "description": "Amy Sisk is a reporter for Inside Energy based in North Dakota.",
+  "link": "https://insideenergy.org/author/asisk/",
+  "slug": "asisk",
+  "avatar_urls": {
+   "24": "https://secure.gravatar.com/avatar/1167e36288942ea3cd815073040bb7522e795f1ed2f3b818117bfe0cf2273a4e?s=24&d=mm&r=g",
+   "48": "https://secure.gravatar.com/avatar/1167e36288942ea3cd815073040bb7522e795f1ed2f3b818117bfe0cf2273a4e?s=48&d=mm&r=g",
+   "96": "https://secure.gravatar.com/avatar/1167e36288942ea3cd815073040bb7522e795f1ed2f3b818117bfe0cf2273a4e?s=96&d=mm&r=g"
+  },
+  "meta": [],
+  "_links": {
+   "self": [
+    {
+     "href": "https://insideenergy.org/wp-json/wp/v2/users/2624239",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://insideenergy.org/wp-json/wp/v2/users"
+    }
+   ]
+  }
+ },
+ {
+  "id": 2625196,
+  "name": "Cooper McKim",
+  "url": "",
+  "description": "",
+  "link": "https://insideenergy.org/author/cmckim/",
+  "slug": "cmckim",
+  "avatar_urls": {
+   "24": "https://secure.gravatar.com/avatar/3190ddcad08344092799323a2adcf163757a8d85041fb46139f502395c55be72?s=24&d=mm&r=g",
+   "48": "https://secure.gravatar.com/avatar/3190ddcad08344092799323a2adcf163757a8d85041fb46139f502395c55be72?s=48&d=mm&r=g",
+   "96": "https://secure.gravatar.com/avatar/3190ddcad08344092799323a2adcf163757a8d85041fb46139f502395c55be72?s=96&d=mm&r=g"
+  },
+  "meta": [],
+  "_links": {
+   "self": [
+    {
+     "href": "https://insideenergy.org/wp-json/wp/v2/users/2625196",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://insideenergy.org/wp-json/wp/v2/users"
+    }
+   ]
+  }
+ },
+ {
+  "id": 2625197,
+  "name": "Madelyn Beck",
+  "url": "",
+  "description": "",
+  "link": "https://insideenergy.org/author/mbeck/",
+  "slug": "mbeck",
+  "avatar_urls": {
+   "24": "https://secure.gravatar.com/avatar/5d3414235ad0fefe04d0a2119d23308f3535f3246a71a379f54d59fb65a9dcd0?s=24&d=mm&r=g",
+   "48": "https://secure.gravatar.com/avatar/5d3414235ad0fefe04d0a2119d23308f3535f3246a71a379f54d59fb65a9dcd0?s=48&d=mm&r=g",
+   "96": "https://secure.gravatar.com/avatar/5d3414235ad0fefe04d0a2119d23308f3535f3246a71a379f54d59fb65a9dcd0?s=96&d=mm&r=g"
+  },
+  "meta": [],
+  "_links": {
+   "self": [
+    {
+     "href": "https://insideenergy.org/wp-json/wp/v2/users/2625197",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://insideenergy.org/wp-json/wp/v2/users"
+    }
+   ]
+  }
+ },
+ {
+  "id": 2625198,
+  "name": "Lindsay Hahn",
+  "url": "http://www.lindsayhahn.net",
+  "description": "",
+  "link": "https://insideenergy.org/author/lhahn/",
+  "slug": "lhahn",
+  "avatar_urls": {
+   "24": "https://secure.gravatar.com/avatar/8d45cc5bb825703c465d530e10317e6b12ce0e55939c68299bfff5a6542f251b?s=24&d=mm&r=g",
+   "48": "https://secure.gravatar.com/avatar/8d45cc5bb825703c465d530e10317e6b12ce0e55939c68299bfff5a6542f251b?s=48&d=mm&r=g",
+   "96": "https://secure.gravatar.com/avatar/8d45cc5bb825703c465d530e10317e6b12ce0e55939c68299bfff5a6542f251b?s=96&d=mm&r=g"
+  },
+  "meta": [],
+  "_links": {
+   "self": [
+    {
+     "href": "https://insideenergy.org/wp-json/wp/v2/users/2625198",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://insideenergy.org/wp-json/wp/v2/users"
+    }
+   ]
+  }
+ }
+]
